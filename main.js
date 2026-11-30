@@ -56,7 +56,7 @@ const CATEGORIES = [
           { id: "lex-set", o: "h", client: "NODO", year: "2026",
             es: { title: "LEX · Set completo", desc: "Fragmento del set: cuatro cámaras, color por momentos de la mezcla, doble exposición y cortes al ritmo de los drops." },
             en: { title: "LEX · Full set", desc: "Excerpt of the set: four cameras, color by moments in the mix, double exposure and cuts on the drops." } },
-          { id: "lex-reels", o: "v", client: "nodo.collective", year: "2026",
+          { id: "lex-reels", o: "v", client: "nodonet_", year: "2026",
             items: [["lex-drop", "El drop", "The drop"], ["lex-atmosfera", "Atmósfera", "Atmosphere"], ["lex-split", "Split", "Split"], ["lex-vhs", "VHS", "VHS"], ["lex-ritmo", "Ritmo", "Rhythm"], ["lex-manos", "Manos", "Hands"]],
             es: { title: "LEX · 6 reels", desc: "Seis reels del mismo set, cada uno con su estilo: el drop, doble exposición, pantalla dividida, VHS, montaje al ritmo y primeros planos de la consola." },
             en: { title: "LEX · 6 reels", desc: "Six reels from the same set, each with its own style: the drop, double exposure, split screen, VHS, beat-cut montage and deck close-ups." } }
