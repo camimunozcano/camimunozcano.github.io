@@ -371,11 +371,11 @@ const PRICING = {
 
   piezas: {
     pdf: "assets/docs/Tarifas-piezas-graficas-Maria-Camila-Munoz.pdf",
-    es: { tab: "Piezas gráficas", title: "Piezas gráficas e impresos", note: "por pieza ✶",
-      lead: "Precios por pieza con IVA incluido. Cada pieza incluye 2 rondas de revisión y archivos finales listos para imprimir (con sangrado) y para usar en digital.",
+    es: { tab: "Piezas gráficas y audiovisuales", title: "Piezas gráficas y audiovisuales", note: "por pieza ✶",
+      lead: "Precios por pieza con IVA incluido. Cada pieza incluye 2 rondas de revisión y archivos finales listos para imprimir (con sangrado) y para usar en digital. En video hago la postproducción: tú grabas y me envías el material, y yo lo edito.",
       tip: "¿Varias piezas en un mismo pedido? Desde 5 piezas tienes 10% de descuento sobre el total, y todas se diseñan con un mismo concepto gráfico." },
-    en: { tab: "Graphic & print", title: "Graphic & print pieces", note: "priced per piece ✶",
-      lead: "Prices per piece. Each one includes 2 revision rounds and final files ready for print (with bleed) and for digital use.",
+    en: { tab: "Graphic & video pieces", title: "Graphic & video pieces", note: "priced per piece ✶",
+      lead: "Prices per piece. Each one includes 2 revision rounds and final files ready for print (with bleed) and for digital use. For video I handle post-production: you film and send me the footage, and I edit it.",
       tip: "Several pieces in one order? From 5 pieces you get 10% off the total, all designed under one graphic concept." },
     cats: [
       { es: "Papelería corporativa", en: "Corporate stationery", rows: [
@@ -431,76 +431,39 @@ const PRICING = {
         ["Set de piezas para pauta digital (3 tamaños)", "Digital ad set (3 sizes)", "$150.000", "$70"],
         ["Mailing o pieza de email marketing", "Email marketing piece", "$200.000", "$90"],
         ["Fondo para videollamadas", "Video call background", "$60.000", "$30"],
-        ["Adaptación de una pieza a otro formato", "Resizing a piece to another format", "$50.000", "$25"]] }
+        ["Adaptación de una pieza a otro formato", "Resizing a piece to another format", "$50.000", "$25"]] },
+      { es: "Postproducción de video", en: "Video post-production", rows: [
+        ["Edición de reel (hasta 60 s)", "Reel edit (up to 60 s)", "$250.000", "$110"],
+        ["Clip de podcast con subtítulos", "Podcast clip with captions", "$180.000", "$80"],
+        ["Video horizontal para YouTube (hasta 3 min)", "Horizontal YouTube video (up to 3 min)", "$350.000", "$155"],
+        ["Video de producto o servicio", "Product or service video", "$450.000", "$200"],
+        ["Evento o set multicámara (hasta 60 min)", "Multi-camera event or set (up to 60 min)", "desde $1.900.000", "from $850"],
+        ["Corrección de color (por video)", "Color grading (per video)", "$120.000", "$55"],
+        ["Subtítulos animados (por video)", "Animated captions (per video)", "$60.000", "$25"],
+        ["Versión en otro formato (9:16 ↔ 16:9)", "Version in another format (9:16 ↔ 16:9)", "$60.000", "$25"]] },
+      { es: "Motion graphics y audio", en: "Motion graphics & audio", rows: [
+        ["Animación de logo", "Logo animation", "$400.000", "$180"],
+        ["Intro u outro animado", "Animated intro or outro", "$250.000", "$110"],
+        ["Motion graphics (por cada 10 s)", "Motion graphics (per 10 s)", "desde $200.000", "from $90"],
+        ["Textos y títulos animados para video", "Animated text and titles for video", "$150.000", "$65"],
+        ["Cintillas animadas (set de 3)", "Animated lower thirds (set of 3)", "$180.000", "$80"],
+        ["Limpieza y masterización de audio (por video)", "Audio cleanup and mastering (per video)", "$120.000", "$55"],
+        ["Musicalización y efectos de sonido", "Music and sound effects", "$150.000", "$65"],
+        ["Hora adicional de set o evento", "Extra hour of set or event", "$600.000", "$270"]] }
     ],
     cond: {
       es: [["Pagos y facturación", ["Pedidos menores a $600.000: 100% por adelantado. Desde $600.000: 50% para iniciar y 50% al aprobar, antes de entregar los archivos finales.", ...COND_PAY.es]],
-        ["Tiempos y horario", [...COND_HOURS.es, "Los tiempos empiezan con el pago y el material completo (textos, fotos y logos). Piezas sencillas: 2–3 días hábiles; medianas: 4–7 días hábiles; extensas: 2–3 semanas."]],
-        ["Revisiones y material", ["Cada pieza incluye 2 rondas de revisión. Una ronda es un grupo de ajustes enviados juntos.", "Cambiar de concepto después de aprobado cuenta como una pieza nueva.", "Los textos y las fotos los entrega el cliente; la redacción de textos se cotiza aparte.", "Las rondas no usadas no se acumulan."]],
-        ["Entrega y alcance", ["No incluye impresión. Puedo recomendarte imprentas y revisar la prueba de color.", "Las fuentes o imágenes con licencia paga se cotizan aparte.", "Al pagar el 100%, recibes los derechos de uso de las piezas. Pueden mostrarse en mi portafolio, salvo acuerdo de confidencialidad.", "Cada propuesta tiene una vigencia de 30 días desde su envío."]]],
+        ["Tiempos y horario", [...COND_HOURS.es, "Los tiempos empiezan con el pago y el material completo (textos, fotos, videos y logos). Piezas sencillas: 2–3 días hábiles; medianas y videos cortos: 4–7 días hábiles; extensas y eventos: 2–3 semanas."]],
+        ["Revisiones y material", ["Cada pieza incluye 2 rondas de revisión. Una ronda es un grupo de ajustes enviados juntos.", "Cambiar de concepto después de aprobado cuenta como una pieza nueva.", "Los textos, las fotos y los videos los entrega el cliente. En video hago la postproducción; no incluye grabación.", "La redacción de textos se cotiza aparte.", "Las rondas no usadas no se acumulan."]],
+        ["Entrega y alcance", ["No incluye impresión. Puedo recomendarte imprentas y revisar la prueba de color.", "Las fuentes, imágenes o música con licencia paga se cotizan aparte. Los videos se entregan en MP4 1080p; los archivos de proyecto se cotizan aparte.", "Al pagar el 100%, recibes los derechos de uso de las piezas. Pueden mostrarse en mi portafolio, salvo acuerdo de confidencialidad.", "Cada propuesta tiene una vigencia de 30 días desde su envío."]]],
       en: [["Payments & invoicing", ["Orders under COP 600.000: 100% upfront. From COP 600.000: 50% to start and 50% on approval, before final files are delivered.", ...COND_PAY.en]],
-        ["Timelines & hours", [...COND_HOURS.en, "Timelines start with payment and complete materials (copy, photos and logos). Simple pieces: 2–3 business days; medium: 4–7 business days; long-form: 2–3 weeks."]],
-        ["Revisions & materials", ["Each piece includes 2 revision rounds. A round is one set of tweaks sent together.", "Changing concept after approval counts as a new piece.", "Copy and photos are provided by the client; copywriting is quoted separately.", "Unused rounds don't carry over."]],
-        ["Delivery & scope", ["Printing is not included. I can recommend print shops and check the color proof.", "Paid font or image licenses are quoted separately.", "On full payment you receive the usage rights to the pieces. They may be shown in my portfolio unless a confidentiality agreement is in place.", "Each proposal is valid for 30 days from the date it is sent."]]]
+        ["Timelines & hours", [...COND_HOURS.en, "Timelines start with payment and complete materials (copy, photos, footage and logos). Simple pieces: 2–3 business days; medium pieces and short videos: 4–7 business days; long-form and events: 2–3 weeks."]],
+        ["Revisions & materials", ["Each piece includes 2 revision rounds. A round is one set of tweaks sent together.", "Changing concept after approval counts as a new piece.", "Copy, photos and footage are provided by the client. For video I handle post-production; filming is not included.", "Copywriting is quoted separately.", "Unused rounds don't carry over."]],
+        ["Delivery & scope", ["Printing is not included. I can recommend print shops and check the color proof.", "Paid font, image or music licenses are quoted separately. Videos are delivered as 1080p MP4; project files are quoted separately.", "On full payment you receive the usage rights to the pieces. They may be shown in my portfolio unless a confidentiality agreement is in place.", "Each proposal is valid for 30 days from the date it is sent."]]]
     },
     custom: {
       es: { kick: "¿no encuentras tu pieza en la lista?", h: "Cotizamos tu proyecto a la medida", p: "Esta lista reúne las piezas más solicitadas, pero cada proyecto tiene sus propias necesidades. Si requieres un formato, un volumen o un tipo de pieza diferente, escríbeme con los detalles: uso, medidas, cantidad y fecha de entrega. Con gusto lo analizamos juntos y te presento una propuesta personalizada, con alcance, tiempos y valor ajustados a tu proyecto.", wa: "¡Hola María Camila! Quiero cotizar piezas gráficas." },
       en: { kick: "can't find your piece on the list?", h: "Let's quote your project to measure", p: "This list covers the most requested pieces, but every project has its own needs. If you need a different format, volume or type of piece, send me the details: use, size, quantity and deadline. I'll gladly review it with you and send a personalized proposal with scope, timeline and price tailored to your project.", wa: "Hi María Camila! I'd like a quote for graphic pieces." }
-    }
-  }
-  ,
-  video: {
-    pdf: "assets/docs/Tarifas-edicion-de-video-Maria-Camila-Munoz.pdf",
-    es: { tab: "Edición de video", title: "Edición de video", note: "dale play ▶",
-      lead: "Edición con ritmo, color y narrativa para reels, sets en vivo, podcast y video de marca. Precios con IVA incluido; tú me envías el material y yo lo convierto en piezas que detienen el scroll.",
-      extras: "Extras y piezas sueltas",
-      tip: "¿Ya tienes un plan de redes conmigo? Los reels adicionales tienen 15% de descuento." },
-    en: { tab: "Video editing", title: "Video editing", note: "hit play ▶",
-      lead: "Editing with pacing, color and storytelling for reels, live sets, podcasts and brand video. You send me the footage and I turn it into pieces that stop the scroll.",
-      extras: "Add-ons and single pieces",
-      tip: "Already on a social media plan with me? Extra reels get 15% off." },
-    plans: [
-      { cop: "250.000", usd: "110",
-        es: { name: "Reel", tag: "Uno que detenga el scroll", for: "Para lanzar un producto, anunciar un evento o probar un formato nuevo.", chips: ["⏱ 3–5 días hábiles", "↻ 2 rondas de revisión"], base: "",
-          items: ["1 reel vertical de hasta 60 s con tu material", "Selección de tomas y cortes al ritmo de la música", "Corrección de color", "Subtítulos animados", "Música libre de derechos", "Logo y cierre de marca", "Entrega en MP4 1080p para redes"] },
-        en: { name: "Reel", tag: "One that stops the scroll", for: "To launch a product, announce an event or test a new format.", chips: ["⏱ 3–5 business days", "↻ 2 revision rounds"], base: "",
-          items: ["1 vertical reel up to 60 s from your footage", "Shot selection and cuts to the beat", "Color correction", "Animated captions", "Royalty-free music", "Brand logo and end card", "1080p MP4 delivery for social"] } },
-      { cop: "850.000", usd: "380", featured: true,
-        es: { name: "Pack de reels", tag: "Contenido constante", for: "Para marcas que quieren publicar video cada semana con una línea visual coherente.", chips: ["⏱ 1–2 semanas", "↻ 2 rondas por reel"], base: "", badge: "★ el más elegido",
-          items: ["4 reels verticales de hasta 60 s", "Línea visual de video: color, tipografía y transiciones", "Ganchos en los primeros 3 segundos", "Subtítulos animados", "Música libre de derechos", "Versión horizontal 16:9 de 1 reel", "Portadas para el feed", "Entrega en MP4 1080p"] },
-        en: { name: "Reel pack", tag: "Consistent content", for: "For brands that want to post video every week with a consistent look.", chips: ["⏱ 1–2 weeks", "↻ 2 rounds per reel"], base: "", badge: "★ most popular",
-          items: ["4 vertical reels up to 60 s", "Video look: color, type and transitions", "Hooks in the first 3 seconds", "Animated captions", "Royalty-free music", "16:9 horizontal version of 1 reel", "Feed covers", "1080p MP4 delivery"] } },
-      { cop: "1.900.000", usd: "850",
-        es: { name: "Evento o set en vivo", tag: "Varias cámaras, un solo ritmo", for: "Para DJ sets, conciertos, conferencias o eventos grabados con varias cámaras.", chips: ["⏱ 2–3 semanas", "↻ 3 rondas de revisión"], base: "",
-          items: ["Edición multicámara de hasta 60 min", "Sincronización con el audio de la consola o el sonido", "Masterización del audio", "Color por momentos y looks de marca", "Logo y créditos", "3 reels verticales con los mejores momentos", "Entregas en 16:9 y 9:16, en MP4 1080p"] },
-        en: { name: "Event or live set", tag: "Many cameras, one rhythm", for: "For DJ sets, concerts, talks or events shot with several cameras.", chips: ["⏱ 2–3 weeks", "↻ 3 revision rounds"], base: "",
-          items: ["Multi-camera edit up to 60 min", "Sync with the mixer or venue audio", "Audio mastering", "Color by moments and brand looks", "Logo and credits", "3 vertical highlight reels", "16:9 and 9:16 delivery, 1080p MP4"] } }
-    ],
-    extras: [
-      ["Reel adicional (hasta 60 s)", "Extra reel (up to 60 s)", "$220.000", "$100"],
-      ["Clip de podcast con subtítulos", "Podcast clip with captions", "$180.000", "$80"],
-      ["Video horizontal para YouTube (hasta 3 min)", "Horizontal YouTube video (up to 3 min)", "$350.000", "$155"],
-      ["Video de producto o servicio", "Product or service video", "$450.000", "$200"],
-      ["Animación de logo o intro/outro", "Logo animation or intro/outro", "$400.000", "$180"],
-      ["Motion graphics (por cada 10 s)", "Motion graphics (per 10 s)", "desde $200.000", "from $90"],
-      ["Versión en otro formato (9:16 ↔ 16:9)", "Version in another format (9:16 ↔ 16:9)", "$60.000", "$25"],
-      ["Hora adicional de set o evento", "Extra hour of set or event", "$600.000", "$270"],
-      ["Ronda de revisión adicional", "Extra revision round", "$60.000", "$25"],
-      ["Entrega urgente (mitad del tiempo, sujeta a disponibilidad)", "Rush delivery (half the time, subject to availability)", "+30%", "+30%"]
-    ],
-    cond: {
-      es: [["Pagos y facturación", ["Reel y pack: 100% por adelantado. Evento o set: 50% para iniciar y 50% al aprobar el corte final, antes de entregar los archivos.", ...COND_PAY.es]],
-        ["Tiempos y horario", [...COND_HOURS.es, "Los tiempos empiezan con el pago y el material completo (videos, audio, logos y referencias)."]],
-        ["Material y revisiones", ["El cliente entrega el material grabado; la grabación se cotiza aparte.", "Una ronda de revisión es un grupo de ajustes, enviados juntos, sobre el corte entregado.", "Cambiar la idea o el material después de aprobado cuenta como un video nuevo.", "Las rondas no usadas no se acumulan."]],
-        ["Entrega y alcance", ["Entrega en MP4 1080p. Los archivos de proyecto (Premiere, After Effects o CapCut) no están incluidos y se cotizan aparte.", "La música es libre de derechos o la que el cliente tenga licenciada.", "Al pagar el 100%, recibes los derechos de uso de los videos. Pueden mostrarse en mi portafolio, salvo acuerdo de confidencialidad.", "Cada propuesta tiene una vigencia de 30 días desde su envío."]]],
-      en: [["Payments & invoicing", ["Reel and pack: 100% upfront. Event or set: 50% to start and 50% on final cut approval, before files are delivered.", ...COND_PAY.en]],
-        ["Timelines & hours", [...COND_HOURS.en, "Timelines start with payment and complete materials (footage, audio, logos and references)."]],
-        ["Footage & revisions", ["The client provides the footage; filming is quoted separately.", "A revision round is one set of tweaks, sent together, on the delivered cut.", "Changing the idea or footage after approval counts as a new video.", "Unused rounds don't carry over."]],
-        ["Delivery & scope", ["Delivered as 1080p MP4. Project files (Premiere, After Effects or CapCut) are not included and are quoted separately.", "Music is royalty-free or licensed by the client.", "On full payment you receive the usage rights to the videos. They may be shown in my portfolio unless a confidentiality agreement is in place.", "Each proposal is valid for 30 days from the date it is sent."]]]
-    },
-    custom: {
-      es: { kick: "¿tu proyecto es otro formato?", h: "Armemos una propuesta de video a la medida", p: "Cada video tiene su propio ritmo. Si necesitas una serie, un documental corto, un anuncio o un volumen distinto de piezas, cuéntame el objetivo, la duración, la cantidad y la fecha de entrega. Con gusto lo revisamos juntos y te presento una propuesta personalizada, con alcance, tiempos y valor ajustados a tu proyecto.", wa: "¡Hola María Camila! Quiero cotizar edición de video." },
-      en: { kick: "is your project a different format?", h: "Let's build a tailored video proposal", p: "Every video has its own rhythm. If you need a series, a short documentary, an ad or a different volume of pieces, tell me the goal, length, quantity and deadline. I'll gladly review it with you and send a personalized proposal with scope, timeline and price tailored to your project.", wa: "Hi María Camila! I'd like a quote for video editing." }
     }
   }
 };
@@ -528,7 +491,7 @@ function bump(str, cur) {
   });
 }
 const cop = s => bump(s, "cop"), usd = s => bump(s, "usd");
-const PRICING_ORDER = ["branding", "redes", "video", "piezas"];
+const PRICING_ORDER = ["branding", "redes", "piezas"];
 let pkgKind = "branding";
 const WA_NUM = "573105675081";
 const waLink = msg => `https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
@@ -579,7 +542,7 @@ function renderPricing() {
   } else {
     body = `<div class="pkg-cats">` + P.cats.map((c, i) => `
       <section class="pkg-cat pk-anim" style="--d:${100 + i * 70}ms">
-        <h4><b>${"ABCDEF"[i]}</b>${esc(c[lang])}</h4>
+        <h4><b>${"ABCDEFGH"[i]}</b>${esc(c[lang])}</h4>
         <table class="pkg-extras">${c.rows.map(priceRow).join("")}</table>
       </section>`).join("") + `</div>`;
   }
