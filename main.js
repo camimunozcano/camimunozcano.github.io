@@ -923,7 +923,6 @@ function render() {
     </article>`).join("");
   renderPricing();
 
-  $("#procSteps").innerHTML = PROCESS[lang].map(([h, p]) => `<li class="reveal"><h4>${esc(h)}</h4><p>${esc(p)}</p></li>`).join("");
   $("#skillChips").innerHTML = SKILLS[lang].map(([g, list]) =>
     `<li class="grp">${esc(g)}</li>` + list.map(s => `<li>${esc(s)}</li>`).join("")).join("");
   $("#softList").innerHTML = TOOLS[lang].map(([g, chips, extra]) =>
