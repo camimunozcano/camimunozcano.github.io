@@ -146,8 +146,11 @@
     <div class="pkg-overlay" id="paquetes" role="dialog" aria-modal="true" aria-labelledby="pkgTitle" hidden>
       <button class="v-btn v-close pkg-close" data-pkg-close aria-label="Cerrar">✕</button>
       <div class="packages pkg-sheet" id="pkgSheet" data-kind="branding">
+        <div class="pkg-fx" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="pkg-band" aria-hidden="true"><div class="pkg-band-track" id="pkgBand"></div></div>
         <div class="pkg-tabs" role="tablist" id="pkgTabs"></div>
-        <div class="pkg-head">
+        <div class="pkg-head" id="pkgHead">
+          <p class="pkg-kicker"><span id="pkgKicker"></span></p>
           <h3 class="sub-title" id="pkgTitle"></h3>
           <p class="section-lead" id="pkgLead"></p>
           <a class="pkg-pdf" id="pkgPdf" href="#" target="_blank" rel="noopener" download><span>Descargar PDF</span> ↓</a>

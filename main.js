@@ -274,30 +274,30 @@ const PRICING = {
       lead: "Three levels for every stage of your business. All include revision rounds, ready-to-use final files and support at every step.",
       extras: "Add-ons for any package" },
     plans: [
-      { cop: "950.000", usd: "370",
+      { cop: "950.000", usd: "425",
         es: { name: "Esencial", tag: "Arranca tu marca", for: "Para emprendimientos que necesitan una imagen profesional rápido.", chips: ["⏱ 7–10 días hábiles", "↻ 2 rondas de revisión"], base: "",
           items: ["Brief y llamada inicial", "2 propuestas de logo", "Logo principal + versión en una tinta", "Paleta de color (HEX, RGB, CMYK)", "2 tipografías recomendadas", "Tarjeta de presentación (frente y reverso)", "Mini guía de uso del logo", "Archivos PNG, JPG, PDF y SVG"] },
         en: { name: "Essential", tag: "Launch your brand", for: "For new businesses that need a professional look, fast.", chips: ["⏱ 7–10 business days", "↻ 2 revision rounds"], base: "",
           items: ["Brief and kickoff call", "2 logo concepts", "Main logo + one-color version", "Color palette (HEX, RGB, CMYK)", "2 recommended typefaces", "Business card (front and back)", "Mini logo usage guide", "PNG, JPG, PDF and SVG files"] } },
-      { cop: "1.900.000", usd: "740",
+      { cop: "1.900.000", usd: "850",
         es: { name: "Profesional", tag: "Marca con presencia", for: "Para negocios que ya venden y necesitan verse consistentes en todos sus canales.", chips: ["⏱ 2–3 semanas", "↻ 3 rondas de revisión"], base: "",
           items: ["Brief y llamada inicial", "Moodboard de dirección visual", "3 propuestas de logo", "Sistema de logo: horizontal, vertical, isotipo y versión en una tinta", "Paleta de color (HEX, RGB, CMYK) y 2 tipografías recomendadas", "Patrón y elementos gráficos de apoyo", "Papelería: tarjeta, hoja membrete y firma de correo", "Kit de redes: 3 plantillas + íconos de destacadas", "Guía de marca básica", "Archivos PNG, JPG, PDF, SVG y editables (AI) en carpeta organizada"] },
         en: { name: "Professional", tag: "A brand with presence", for: "For businesses already selling that need to look consistent everywhere.", chips: ["⏱ 2–3 weeks", "↻ 3 revision rounds"], base: "",
           items: ["Brief and kickoff call", "Visual direction moodboard", "3 logo concepts", "Logo system: horizontal, vertical, symbol and one-color version", "Color palette (HEX, RGB, CMYK) and 2 recommended typefaces", "Pattern and supporting graphic elements", "Stationery: business card, letterhead and email signature", "Social kit: 3 templates + highlight icons", "Basic brand guide", "PNG, JPG, PDF, SVG and editable (AI) files, neatly organized"] } },
-      { cop: "3.350.000", usd: "1,300", featured: true,
+      { cop: "3.350.000", usd: "1,500", featured: true,
         es: { name: "Integral", tag: "Marca completa", for: "Para marcas que quieren una identidad sólida, con estrategia y un manual que cualquiera pueda seguir.", chips: ["⏱ 4–5 semanas", "↻ 4 rondas de revisión"], base: "", badge: "★ el más completo",
           items: ["Brief y llamada inicial", "Estrategia de marca: benchmarking de 3–5 competidores, público, personalidad, propuesta de valor y tono", "Moodboard de dirección visual", "3 propuestas de logo", "Sistema de logo completo (horizontal, vertical, isotipo y una tinta) + favicon", "Paleta de color y 2 tipografías recomendadas", "Patrón, elementos gráficos y set de 6 íconos de marca", "Papelería completa: tarjeta, membrete, sobre, carpeta, firma de correo y plantilla de cotización", "Kit de redes ampliado: 6 plantillas, portadas e íconos de destacadas", "3 mockups de aplicación (empaque, merch o señalética)", "Animación del logo (5 s) para redes y video", "Manual de marca completo", "Archivos en todos los formatos + editables (AI)", "30 días de acompañamiento después de la entrega"] },
         en: { name: "Complete", tag: "The full brand", for: "For brands that want a solid identity, with strategy and guidelines anyone can follow.", chips: ["⏱ 4–5 weeks", "↻ 4 revision rounds"], base: "", badge: "★ the full package",
           items: ["Brief and kickoff call", "Brand strategy: benchmark of 3–5 competitors, audience, personality, value proposition and tone", "Visual direction moodboard", "3 logo concepts", "Full logo system (horizontal, vertical, symbol and one-color) + favicon", "Color palette and 2 recommended typefaces", "Pattern, graphic elements and a set of 6 brand icons", "Full stationery: business card, letterhead, envelope, folder, email signature and quote template", "Extended social kit: 6 templates, covers and highlight icons", "3 application mockups (packaging, merch or signage)", "Logo animation (5 s) for social and video", "Complete brand guidelines", "Files in every format + editable sources (AI)", "30 days of post-launch support"] } }
     ],
     extras: [
-      ["Ronda de revisión adicional", "Extra revision round", "$120.000", "$45"],
-      ["Propuesta de logo adicional", "Extra logo concept", "$250.000", "$100"],
-      ["Animación de logo (Esencial o Profesional)", "Logo animation (Essential or Professional)", "$400.000", "$155"],
-      ["Plantilla de redes adicional", "Extra social template", "$60.000", "$25"],
-      ["Pieza de papelería adicional", "Extra stationery piece", "$90.000", "$35"],
-      ["Diseño de etiqueta o empaque", "Label or packaging design", "desde $400.000", "from $155"],
-      ["Pasar de la guía básica al manual completo", "Upgrade basic guide to full guidelines", "$1.100.000", "$430"],
+      ["Ronda de revisión adicional", "Extra revision round", "$120.000", "$50"],
+      ["Propuesta de logo adicional", "Extra logo concept", "$250.000", "$115"],
+      ["Animación de logo (Esencial o Profesional)", "Logo animation (Essential or Professional)", "$400.000", "$180"],
+      ["Plantilla de redes adicional", "Extra social template", "$60.000", "$30"],
+      ["Pieza de papelería adicional", "Extra stationery piece", "$90.000", "$40"],
+      ["Diseño de etiqueta o empaque", "Label or packaging design", "desde $400.000", "from $180"],
+      ["Pasar de la guía básica al manual completo", "Upgrade basic guide to full guidelines", "$1.100.000", "$495"],
       ["Entrega urgente (mitad del tiempo, sujeta a disponibilidad)", "Rush delivery (half the time, subject to availability)", "+30%", "+30%"]
     ],
     cond: {
@@ -327,30 +327,30 @@ const PRICING = {
       extras: "Add-ons for any plan",
       tip: "Already built your brand with me? Get 10% off the first month of any social media plan." },
     plans: [
-      { cop: "900.000", usd: "350",
+      { cop: "900.000", usd: "400",
         es: { name: "Presencia", tag: "Estar y verse bien", for: "Para negocios que necesitan estar presentes en redes y verse profesionales.", chips: ["📱 1 red (Instagram)", "↻ 1 ronda por parrilla"], base: "Cada mes recibes:",
           items: ["8 posts (posts y carruseles)", "8 historias", "Parrilla mensual con copys", "Programación de publicaciones", "Línea gráfica coherente con tu marca", "Archivos de cada pieza para tu archivo"] },
         en: { name: "Presence", tag: "Be there, look good", for: "For businesses that need to be on social media and look professional.", chips: ["📱 1 network (Instagram)", "↻ 1 round per grid"], base: "Every month you get:",
           items: ["8 posts (single and carousels)", "8 stories", "Monthly content grid with copy", "Post scheduling", "A visual line consistent with your brand", "Files of every piece for your records"] } },
-      { cop: "1.800.000", usd: "700", featured: true,
+      { cop: "1.800.000", usd: "800", featured: true,
         es: { name: "Crecimiento", tag: "Conectar y crecer", for: "Para marcas que quieren crecer, conectar con su comunidad y medir lo que funciona.", chips: ["📱 1 red", "↻ 2 rondas por parrilla"], base: "Cada mes recibes:", badge: "★ el más elegido",
           items: ["12 posts (incluye 4 carruseles)", "12 historias", "2 reels editados con tu material", "Parrilla mensual con copys y hashtags", "Programación de publicaciones", "Respuesta a comentarios y mensajes en días hábiles", "Reporte mensual con métricas", "Archivos de cada pieza para tu archivo"] },
         en: { name: "Growth", tag: "Connect and grow", for: "For brands that want to grow, connect with their community and measure what works.", chips: ["📱 1 network", "↻ 2 rounds per grid"], base: "Every month you get:", badge: "★ most popular",
           items: ["12 posts (including 4 carousels)", "12 stories", "2 reels edited from your footage", "Monthly content grid with copy and hashtags", "Post scheduling", "Replies to comments and messages on business days", "Monthly metrics report", "Files of every piece for your records"] } },
-      { cop: "3.200.000", usd: "1,250",
+      { cop: "3.200.000", usd: "1,450",
         es: { name: "Marca activa", tag: "Destacar con estrategia", for: "Para marcas que quieren resultados medibles y contenido que se diferencie de la competencia.", chips: ["📱 Hasta 3 redes", "↻ 2 rondas + ajustes"], base: "Cada mes recibes:",
           items: ["16 posts (incluye 6 carruseles)", "20 historias", "4 reels con edición y motion graphics", "Estrategia y calendario de contenido mensual", "Parrilla mensual con copys y hashtags", "Programación de publicaciones", "Gestión completa de comunidad en días hábiles", "Reporte con KPIs y reunión mensual de resultados", "Benchmarking de la competencia cada 3 meses"] },
         en: { name: "Active brand", tag: "Stand out with strategy", for: "For brands that want measurable results and content that stands apart from the competition.", chips: ["📱 Up to 3 networks", "↻ 2 rounds + tweaks"], base: "Every month you get:",
           items: ["16 posts (including 6 carousels)", "20 stories", "4 reels with editing and motion graphics", "Monthly content strategy and calendar", "Monthly content grid with copy and hashtags", "Post scheduling", "Full community management on business days", "KPI report and monthly results meeting", "Competitor benchmarking every 3 months"] } }
     ],
     extras: [
-      ["Post adicional", "Extra post", "$60.000", "$25"],
-      ["Historia adicional", "Extra story", "$25.000", "$10"],
-      ["Reel adicional (edición + motion, con tu material)", "Extra reel (editing + motion, from your footage)", "$150.000", "$60"],
-      ["Red social adicional (adaptación de la parrilla)", "Extra social network (grid adaptation)", "$350.000 / mes", "$135 / month"],
-      ["Manejo de pauta en Meta Ads (no incluye el presupuesto)", "Meta Ads management (ad budget not included)", "$400.000 / mes", "$155 / month"],
-      ["Sesión de fotos de producto (media jornada)", "Product photo shoot (half day)", "$450.000", "$175"],
-      ["Kit de 6 plantillas editables en Canva", "Kit of 6 editable Canva templates", "$250.000", "$100"],
+      ["Post adicional", "Extra post", "$60.000", "$30"],
+      ["Historia adicional", "Extra story", "$25.000", "$12"],
+      ["Reel adicional (edición + motion, con tu material)", "Extra reel (editing + motion, from your footage)", "$150.000", "$70"],
+      ["Red social adicional (adaptación de la parrilla)", "Extra social network (grid adaptation)", "$350.000 / mes", "$155 / month"],
+      ["Manejo de pauta en Meta Ads (no incluye el presupuesto)", "Meta Ads management (ad budget not included)", "$400.000 / mes", "$180 / month"],
+      ["Sesión de fotos de producto (media jornada)", "Product photo shoot (half day)", "$450.000", "$200"],
+      ["Kit de 6 plantillas editables en Canva", "Kit of 6 editable Canva templates", "$250.000", "$115"],
       ["Pago trimestral por adelantado", "Quarterly payment in advance", "−10%", "−10%"]
     ],
     cond: {
@@ -379,59 +379,59 @@ const PRICING = {
       tip: "Several pieces in one order? From 5 pieces you get 10% off the total, all designed under one graphic concept." },
     cats: [
       { es: "Papelería corporativa", en: "Corporate stationery", rows: [
-        ["Tarjeta de presentación (frente y reverso)", "Business card (front and back)", "$90.000", "$35"],
-        ["Hoja membrete", "Letterhead", "$80.000", "$30"],
-        ["Sobre corporativo", "Envelope", "$100.000", "$40"],
-        ["Carpeta corporativa", "Presentation folder", "$280.000", "$110"],
-        ["Firma de correo", "Email signature", "$70.000", "$30"],
-        ["Plantilla de cotización o factura", "Quote or invoice template", "$100.000", "$40"],
-        ["Plantilla de documento (Word o Google Docs)", "Document template (Word or Google Docs)", "$120.000", "$45"],
-        ["Carné o credencial de empleado", "Employee ID badge", "$90.000", "$35"]] },
+        ["Tarjeta de presentación (frente y reverso)", "Business card (front and back)", "$90.000", "$40"],
+        ["Hoja membrete", "Letterhead", "$80.000", "$35"],
+        ["Sobre corporativo", "Envelope", "$100.000", "$45"],
+        ["Carpeta corporativa", "Presentation folder", "$280.000", "$125"],
+        ["Firma de correo", "Email signature", "$70.000", "$35"],
+        ["Plantilla de cotización o factura", "Quote or invoice template", "$100.000", "$45"],
+        ["Plantilla de documento (Word o Google Docs)", "Document template (Word or Google Docs)", "$120.000", "$50"],
+        ["Carné o credencial de empleado", "Employee ID badge", "$90.000", "$40"]] },
       { es: "Publicidad impresa", en: "Print advertising", rows: [
-        ["Flyer o volante · una cara", "Flyer · one side", "$120.000", "$45"],
-        ["Flyer o volante · dos caras", "Flyer · two sides", "$170.000", "$65"],
-        ["Afiche o póster", "Poster", "$150.000", "$60"],
-        ["Pendón o roll-up", "Banner or roll-up", "$180.000", "$70"],
-        ["Valla, aviso o gran formato", "Billboard, sign or large format", "desde $250.000", "from $100"],
-        ["Brochure díptico", "Bi-fold brochure", "$220.000", "$85"],
-        ["Brochure tríptico", "Tri-fold brochure", "$280.000", "$110"],
-        ["Aviso para revista o prensa (página)", "Magazine or newspaper ad (full page)", "$250.000", "$100"]] },
+        ["Flyer o volante · una cara", "Flyer · one side", "$120.000", "$50"],
+        ["Flyer o volante · dos caras", "Flyer · two sides", "$170.000", "$75"],
+        ["Afiche o póster", "Poster", "$150.000", "$70"],
+        ["Pendón o roll-up", "Banner or roll-up", "$180.000", "$80"],
+        ["Valla, aviso o gran formato", "Billboard, sign or large format", "desde $250.000", "from $115"],
+        ["Brochure díptico", "Bi-fold brochure", "$220.000", "$100"],
+        ["Brochure tríptico", "Tri-fold brochure", "$280.000", "$125"],
+        ["Aviso para revista o prensa (página)", "Magazine or newspaper ad (full page)", "$250.000", "$115"]] },
       { es: "Editorial y presentaciones", en: "Editorial & presentations", rows: [
-        ["Press kit (hasta 8 páginas)", "Press kit (up to 8 pages)", "$600.000", "$235"],
-        ["Portafolio de servicios (hasta 8 páginas)", "Services portfolio (up to 8 pages)", "$500.000", "$195"],
-        ["Presentación corporativa (hasta 12 diapositivas)", "Company presentation (up to 12 slides)", "$450.000", "$175"],
-        ["Plantilla de presentación editable", "Editable presentation template", "$350.000", "$135"],
-        ["Catálogo, revista o cartilla (por página, mín. 8)", "Catalog, magazine or booklet (per page, min. 8)", "$70.000", "$30"],
-        ["Portada de catálogo, libro o informe", "Catalog, book or report cover", "$200.000", "$80"],
-        ["Infografía", "Infographic", "$250.000", "$100"],
-        ["Calendario (12 meses + portada)", "Calendar (12 months + cover)", "$450.000", "$175"]] },
+        ["Press kit (hasta 8 páginas)", "Press kit (up to 8 pages)", "$600.000", "$270"],
+        ["Portafolio de servicios (hasta 8 páginas)", "Services portfolio (up to 8 pages)", "$500.000", "$225"],
+        ["Presentación corporativa (hasta 12 diapositivas)", "Company presentation (up to 12 slides)", "$450.000", "$200"],
+        ["Plantilla de presentación editable", "Editable presentation template", "$350.000", "$155"],
+        ["Catálogo, revista o cartilla (por página, mín. 8)", "Catalog, magazine or booklet (per page, min. 8)", "$70.000", "$35"],
+        ["Portada de catálogo, libro o informe", "Catalog, book or report cover", "$200.000", "$90"],
+        ["Infografía", "Infographic", "$250.000", "$115"],
+        ["Calendario (12 meses + portada)", "Calendar (12 months + cover)", "$450.000", "$200"]] },
       { es: "Empaque y producto", en: "Packaging & product", rows: [
-        ["Etiqueta de producto (por referencia)", "Product label (per SKU)", "$400.000", "$155"],
-        ["Adaptación de etiqueta a otra referencia", "Label adaptation to another SKU", "$120.000", "$45"],
-        ["Empaque o caja", "Packaging or box", "desde $700.000", "from $275"],
-        ["Bolsa de marca", "Branded shopping bag", "$200.000", "$80"],
-        ["Sticker o sello de marca", "Brand sticker or seal", "$90.000", "$35"],
-        ["Tag o colgante para producto", "Product hang tag", "$90.000", "$35"],
-        ["Tarjeta de agradecimiento para pedidos", "Thank-you card for orders", "$90.000", "$35"],
-        ["Papel de envoltura o patrón para empaque", "Wrapping paper or packaging pattern", "$150.000", "$60"]] },
+        ["Etiqueta de producto (por referencia)", "Product label (per SKU)", "$400.000", "$180"],
+        ["Adaptación de etiqueta a otra referencia", "Label adaptation to another SKU", "$120.000", "$50"],
+        ["Empaque o caja", "Packaging or box", "desde $700.000", "from $315"],
+        ["Bolsa de marca", "Branded shopping bag", "$200.000", "$90"],
+        ["Sticker o sello de marca", "Brand sticker or seal", "$90.000", "$40"],
+        ["Tag o colgante para producto", "Product hang tag", "$90.000", "$40"],
+        ["Tarjeta de agradecimiento para pedidos", "Thank-you card for orders", "$90.000", "$40"],
+        ["Papel de envoltura o patrón para empaque", "Wrapping paper or packaging pattern", "$150.000", "$70"]] },
       { es: "Eventos y punto de venta", en: "Events & point of sale", rows: [
-        ["Invitación", "Invitation", "$120.000", "$45"],
-        ["Programa o agenda de evento", "Event program or agenda", "$150.000", "$60"],
-        ["Menú de 1 página", "One-page menu", "$150.000", "$60"],
-        ["Menú tipo carta (hasta 4 páginas)", "Menu booklet (up to 4 pages)", "$350.000", "$135"],
-        ["Backing o fondo de prensa", "Step-and-repeat backdrop", "$250.000", "$100"],
-        ["Hablador o display de mesa", "Table tent or counter display", "$90.000", "$35"],
-        ["Señalética (por pieza)", "Signage (per piece)", "$90.000", "$35"],
-        ["Gráfica para stand o mueble de exhibición", "Booth or display graphics", "desde $400.000", "from $155"]] },
+        ["Invitación", "Invitation", "$120.000", "$50"],
+        ["Programa o agenda de evento", "Event program or agenda", "$150.000", "$70"],
+        ["Menú de 1 página", "One-page menu", "$150.000", "$70"],
+        ["Menú tipo carta (hasta 4 páginas)", "Menu booklet (up to 4 pages)", "$350.000", "$155"],
+        ["Backing o fondo de prensa", "Step-and-repeat backdrop", "$250.000", "$115"],
+        ["Hablador o display de mesa", "Table tent or counter display", "$90.000", "$40"],
+        ["Señalética (por pieza)", "Signage (per piece)", "$90.000", "$40"],
+        ["Gráfica para stand o mueble de exhibición", "Booth or display graphics", "desde $400.000", "from $180"]] },
       { es: "Piezas digitales", en: "Digital pieces", rows: [
-        ["Banner web", "Web banner", "$120.000", "$45"],
-        ["Post para redes", "Social media post", "$60.000", "$25"],
-        ["Historia para redes", "Social media story", "$50.000", "$20"],
-        ["Portada para Facebook, YouTube o LinkedIn", "Facebook, YouTube or LinkedIn cover", "$90.000", "$35"],
-        ["Set de piezas para pauta digital (3 tamaños)", "Digital ad set (3 sizes)", "$150.000", "$60"],
-        ["Mailing o pieza de email marketing", "Email marketing piece", "$200.000", "$80"],
-        ["Fondo para videollamadas", "Video call background", "$60.000", "$25"],
-        ["Adaptación de una pieza a otro formato", "Resizing a piece to another format", "$50.000", "$20"]] }
+        ["Banner web", "Web banner", "$120.000", "$50"],
+        ["Post para redes", "Social media post", "$60.000", "$30"],
+        ["Historia para redes", "Social media story", "$50.000", "$25"],
+        ["Portada para Facebook, YouTube o LinkedIn", "Facebook, YouTube or LinkedIn cover", "$90.000", "$40"],
+        ["Set de piezas para pauta digital (3 tamaños)", "Digital ad set (3 sizes)", "$150.000", "$70"],
+        ["Mailing o pieza de email marketing", "Email marketing piece", "$200.000", "$90"],
+        ["Fondo para videollamadas", "Video call background", "$60.000", "$30"],
+        ["Adaptación de una pieza a otro formato", "Resizing a piece to another format", "$50.000", "$25"]] }
     ],
     cond: {
       es: [["Pagos y facturación", ["Pedidos menores a $600.000: 100% por adelantado. Desde $600.000: 50% para iniciar y 50% al aprobar, antes de entregar los archivos finales.", ...COND_PAY.es]],
@@ -448,13 +448,69 @@ const PRICING = {
       en: { kick: "can't find your piece on the list?", h: "Let's quote your project to measure", p: "This list covers the most requested pieces, but every project has its own needs. If you need a different format, volume or type of piece, send me the details: use, size, quantity and deadline. I'll gladly review it with you and send a personalized proposal with scope, timeline and price tailored to your project.", wa: "Hi María Camila! I'd like a quote for graphic pieces." }
     }
   }
+  ,
+  video: {
+    pdf: "assets/docs/Tarifas-edicion-de-video-Maria-Camila-Munoz.pdf",
+    es: { tab: "Edición de video", title: "Edición de video", note: "dale play ▶",
+      lead: "Edición con ritmo, color y narrativa para reels, sets en vivo, podcast y video de marca. Precios con IVA incluido; tú me envías el material y yo lo convierto en piezas que detienen el scroll.",
+      extras: "Extras y piezas sueltas",
+      tip: "¿Ya tienes un plan de redes conmigo? Los reels adicionales tienen 15% de descuento." },
+    en: { tab: "Video editing", title: "Video editing", note: "hit play ▶",
+      lead: "Editing with pacing, color and storytelling for reels, live sets, podcasts and brand video. You send me the footage and I turn it into pieces that stop the scroll.",
+      extras: "Add-ons and single pieces",
+      tip: "Already on a social media plan with me? Extra reels get 15% off." },
+    plans: [
+      { cop: "250.000", usd: "110",
+        es: { name: "Reel", tag: "Uno que detenga el scroll", for: "Para lanzar un producto, anunciar un evento o probar un formato nuevo.", chips: ["⏱ 3–5 días hábiles", "↻ 2 rondas de revisión"], base: "",
+          items: ["1 reel vertical de hasta 60 s con tu material", "Selección de tomas y cortes al ritmo de la música", "Corrección de color", "Subtítulos animados", "Música libre de derechos", "Logo y cierre de marca", "Entrega en MP4 1080p para redes"] },
+        en: { name: "Reel", tag: "One that stops the scroll", for: "To launch a product, announce an event or test a new format.", chips: ["⏱ 3–5 business days", "↻ 2 revision rounds"], base: "",
+          items: ["1 vertical reel up to 60 s from your footage", "Shot selection and cuts to the beat", "Color correction", "Animated captions", "Royalty-free music", "Brand logo and end card", "1080p MP4 delivery for social"] } },
+      { cop: "850.000", usd: "380", featured: true,
+        es: { name: "Pack de reels", tag: "Contenido constante", for: "Para marcas que quieren publicar video cada semana con una línea visual coherente.", chips: ["⏱ 1–2 semanas", "↻ 2 rondas por reel"], base: "", badge: "★ el más elegido",
+          items: ["4 reels verticales de hasta 60 s", "Línea visual de video: color, tipografía y transiciones", "Ganchos en los primeros 3 segundos", "Subtítulos animados", "Música libre de derechos", "Versión horizontal 16:9 de 1 reel", "Portadas para el feed", "Entrega en MP4 1080p"] },
+        en: { name: "Reel pack", tag: "Consistent content", for: "For brands that want to post video every week with a consistent look.", chips: ["⏱ 1–2 weeks", "↻ 2 rounds per reel"], base: "", badge: "★ most popular",
+          items: ["4 vertical reels up to 60 s", "Video look: color, type and transitions", "Hooks in the first 3 seconds", "Animated captions", "Royalty-free music", "16:9 horizontal version of 1 reel", "Feed covers", "1080p MP4 delivery"] } },
+      { cop: "1.900.000", usd: "850",
+        es: { name: "Evento o set en vivo", tag: "Varias cámaras, un solo ritmo", for: "Para DJ sets, conciertos, conferencias o eventos grabados con varias cámaras.", chips: ["⏱ 2–3 semanas", "↻ 3 rondas de revisión"], base: "",
+          items: ["Edición multicámara de hasta 60 min", "Sincronización con el audio de la consola o el sonido", "Masterización del audio", "Color por momentos y looks de marca", "Logo y créditos", "3 reels verticales con los mejores momentos", "Entregas en 16:9 y 9:16, en MP4 1080p"] },
+        en: { name: "Event or live set", tag: "Many cameras, one rhythm", for: "For DJ sets, concerts, talks or events shot with several cameras.", chips: ["⏱ 2–3 weeks", "↻ 3 revision rounds"], base: "",
+          items: ["Multi-camera edit up to 60 min", "Sync with the mixer or venue audio", "Audio mastering", "Color by moments and brand looks", "Logo and credits", "3 vertical highlight reels", "16:9 and 9:16 delivery, 1080p MP4"] } }
+    ],
+    extras: [
+      ["Reel adicional (hasta 60 s)", "Extra reel (up to 60 s)", "$220.000", "$100"],
+      ["Clip de podcast con subtítulos", "Podcast clip with captions", "$180.000", "$80"],
+      ["Video horizontal para YouTube (hasta 3 min)", "Horizontal YouTube video (up to 3 min)", "$350.000", "$155"],
+      ["Video de producto o servicio", "Product or service video", "$450.000", "$200"],
+      ["Animación de logo o intro/outro", "Logo animation or intro/outro", "$400.000", "$180"],
+      ["Motion graphics (por cada 10 s)", "Motion graphics (per 10 s)", "desde $200.000", "from $90"],
+      ["Versión en otro formato (9:16 ↔ 16:9)", "Version in another format (9:16 ↔ 16:9)", "$60.000", "$25"],
+      ["Hora adicional de set o evento", "Extra hour of set or event", "$600.000", "$270"],
+      ["Ronda de revisión adicional", "Extra revision round", "$60.000", "$25"],
+      ["Entrega urgente (mitad del tiempo, sujeta a disponibilidad)", "Rush delivery (half the time, subject to availability)", "+30%", "+30%"]
+    ],
+    cond: {
+      es: [["Pagos y facturación", ["Reel y pack: 100% por adelantado. Evento o set: 50% para iniciar y 50% al aprobar el corte final, antes de entregar los archivos.", ...COND_PAY.es]],
+        ["Tiempos y horario", [...COND_HOURS.es, "Los tiempos empiezan con el pago y el material completo (videos, audio, logos y referencias)."]],
+        ["Material y revisiones", ["El cliente entrega el material grabado; la grabación se cotiza aparte.", "Una ronda de revisión es un grupo de ajustes, enviados juntos, sobre el corte entregado.", "Cambiar la idea o el material después de aprobado cuenta como un video nuevo.", "Las rondas no usadas no se acumulan."]],
+        ["Entrega y alcance", ["Entrega en MP4 1080p. Los archivos de proyecto (Premiere, After Effects o CapCut) no están incluidos y se cotizan aparte.", "La música es libre de derechos o la que el cliente tenga licenciada.", "Al pagar el 100%, recibes los derechos de uso de los videos. Pueden mostrarse en mi portafolio, salvo acuerdo de confidencialidad.", "Cada propuesta tiene una vigencia de 30 días desde su envío."]]],
+      en: [["Payments & invoicing", ["Reel and pack: 100% upfront. Event or set: 50% to start and 50% on final cut approval, before files are delivered.", ...COND_PAY.en]],
+        ["Timelines & hours", [...COND_HOURS.en, "Timelines start with payment and complete materials (footage, audio, logos and references)."]],
+        ["Footage & revisions", ["The client provides the footage; filming is quoted separately.", "A revision round is one set of tweaks, sent together, on the delivered cut.", "Changing the idea or footage after approval counts as a new video.", "Unused rounds don't carry over."]],
+        ["Delivery & scope", ["Delivered as 1080p MP4. Project files (Premiere, After Effects or CapCut) are not included and are quoted separately.", "Music is royalty-free or licensed by the client.", "On full payment you receive the usage rights to the videos. They may be shown in my portfolio unless a confidentiality agreement is in place.", "Each proposal is valid for 30 days from the date it is sent."]]]
+    },
+    custom: {
+      es: { kick: "¿tu proyecto es otro formato?", h: "Armemos una propuesta de video a la medida", p: "Cada video tiene su propio ritmo. Si necesitas una serie, un documental corto, un anuncio o un volumen distinto de piezas, cuéntame el objetivo, la duración, la cantidad y la fecha de entrega. Con gusto lo revisamos juntos y te presento una propuesta personalizada, con alcance, tiempos y valor ajustados a tu proyecto.", wa: "¡Hola María Camila! Quiero cotizar edición de video." },
+      en: { kick: "is your project a different format?", h: "Let's build a tailored video proposal", p: "Every video has its own rhythm. If you need a series, a short documentary, an ad or a different volume of pieces, tell me the goal, length, quantity and deadline. I'll gladly review it with you and send a personalized proposal with scope, timeline and price tailored to your project.", wa: "Hi María Camila! I'd like a quote for video editing." }
+    }
+  }
 };
 /* ---------- AJUSTE ANUAL POR IPC ----------
    Los precios de arriba son los de 2026. Cada enero se agrega aquí el IPC del año que terminó
    (variación anual del DANE, en %). Desde el 1 de enero del año siguiente, la web sube todos los
    precios (COP y USD) en ese porcentaje y los redondea: COP a 1.000 / 10.000 / 50.000 según el
    valor, USD a 5 o 10. Ejemplo: { 2026: 5.1 } aplica +5,1% desde el 1 de enero de 2027. */
-const IPC = {};
+const IPC = {
+};
 const IPC_FACTOR = (() => {
   const now = new Date(); let f = 1;
   for (const [y, p] of Object.entries(IPC)) if (now >= new Date(+y + 1, 0, 1)) f *= 1 + p / 100;
@@ -472,7 +528,7 @@ function bump(str, cur) {
   });
 }
 const cop = s => bump(s, "cop"), usd = s => bump(s, "usd");
-const PRICING_ORDER = ["branding", "redes", "piezas"];
+const PRICING_ORDER = ["branding", "redes", "video", "piezas"];
 let pkgKind = "branding";
 const WA_NUM = "573105675081";
 const waLink = msg => `https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
@@ -488,9 +544,14 @@ function renderPricing() {
   const es = lang === "es", P = PRICING[pkgKind], d = P[lang];
   const sheet = $("#pkgSheet");
   sheet.dataset.kind = pkgKind;
-  $("#pkgTabs").innerHTML = PRICING_ORDER.map(k =>
+  const n = PRICING_ORDER.indexOf(pkgKind) + 1;
+  $("#pkgTabs").innerHTML = `<span class="pkg-tabs-ink" aria-hidden="true"></span>` + PRICING_ORDER.map(k =>
     `<button type="button" role="tab" class="pkg-tab" data-kind="${k}" aria-selected="${k === pkgKind}">${esc(PRICING[k][lang].tab)}</button>`).join("");
-  $("#pkgTitle").innerHTML = `${esc(d.title)} <span class="hand pkg-note">${esc(d.note)}</span>`;
+  // Franja animada con los cuatro servicios
+  const words = PRICING_ORDER.map(k => `<span>${esc(PRICING[k][lang].tab)}</span><em>✶</em>`).join("");
+  $("#pkgBand").innerHTML = words + words + words + words;
+  $("#pkgKicker").textContent = `${es ? "Tarifas" : "Rates"} ${new Date().getFullYear()} · ${pad(n)} / ${pad(PRICING_ORDER.length)}`;
+  $("#pkgTitle").innerHTML = `<span class="pkg-title-txt">${esc(d.title)}</span> <span class="hand pkg-note">${esc(d.note)}</span>`;
   $("#pkgLead").textContent = d.lead;
   const dl = $("#pkgPdf"); dl.href = P.pdf; dl.querySelector("span").textContent = t("pkg.pdf");
 
@@ -501,31 +562,31 @@ function renderPricing() {
       const main = "$" + (es ? cop(p.cop) : usd(p.usd));
       const alt = (es ? "USD $" + usd(p.usd) : "COP $" + cop(p.cop)) + (P.monthly ? " · " + t("pkg.month") : "");
       return `
-      <article class="pkg reveal in${p.featured ? " featured" : ""}">
+      <article class="pkg pk-anim${p.featured ? " featured" : ""}" style="--d:${120 + i * 110}ms">
         ${p.featured ? `<span class="sticker s-lime pkg-badge">${esc(x.badge)}</span>` : ""}
         <p class="pkg-level">0${i + 1}</p>
         <h4 class="pkg-name">${esc(x.name)}</h4>
         <p class="pkg-tag hand">${esc(x.tag)}</p>
         <p class="pkg-for">${esc(x.for)}</p>
-        <div class="pkg-price"><b>${main}</b><span>${es ? "COP" : "USD"}</span></div>
+        <div class="pkg-price"><b data-count="${main}">${main}</b><span>${es ? "COP" : "USD"}</span></div>
         <p class="pkg-alt">${esc(alt)}</p>
         <ul class="pkg-meta">${x.chips.map(c => `<li>${esc(c)}</li>`).join("")}</ul>
         ${x.base ? `<p class="pkg-base">${esc(x.base)}</p>` : ""}
-        <ul class="pkg-items">${x.items.map(it => `<li>${esc(it)}</li>`).join("")}</ul>
+        <ul class="pkg-items">${x.items.map((it, j) => `<li style="--i:${j}">${esc(it)}</li>`).join("")}</ul>
         <a class="btn ${p.featured ? "btn-primary" : "btn-ghost"} magnetic pkg-cta" href="${waLink(`${t("pkg.wa")} ${x.name} (${d.tab}).`)}" target="_blank" rel="noopener">${t("pkg.cta")} ↗</a>
       </article>`;
     }).join("") + `</div>`;
   } else {
     body = `<div class="pkg-cats">` + P.cats.map((c, i) => `
-      <section class="pkg-cat reveal in">
+      <section class="pkg-cat pk-anim" style="--d:${100 + i * 70}ms">
         <h4><b>${"ABCDEF"[i]}</b>${esc(c[lang])}</h4>
         <table class="pkg-extras">${c.rows.map(priceRow).join("")}</table>
       </section>`).join("") + `</div>`;
   }
-  if (d.tip) body += `<p class="pkg-tip"><span aria-hidden="true">✶</span> ${esc(d.tip)}</p>`;
+  if (d.tip) body += `<p class="pkg-tip pk-anim" style="--d:420ms"><span aria-hidden="true">✶</span> ${esc(d.tip)}</p>`;
   const cu = P.custom[lang];
   body += `
-    <div class="pkg-custom reveal in">
+    <div class="pkg-custom pk-anim" style="--d:480ms">
       <div><p class="hand">${esc(cu.kick)}</p><h4>${esc(cu.h)}</h4><p>${esc(cu.p)}</p></div>
       <a class="btn btn-primary magnetic" href="${waLink(cu.wa)}" target="_blank" rel="noopener">${t("pkg.talk")} ✶</a>
     </div>
@@ -534,10 +595,52 @@ function renderPricing() {
     <section class="pkg-terms">
       <h4>${t("pkg.condTitle")}</h4>
       <div class="pkg-cond">${P.cond[lang].map(([h, list], i) =>
-        `<div><h5><i>${i + 1}</i>${esc(h)}</h5><ul>${list.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>`).join("")}</div>
+        `<div class="pk-anim" style="--d:${520 + i * 80}ms"><h5><i>${i + 1}</i>${esc(h)}</h5><ul>${list.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>`).join("")}</div>
     </section>`;
   $("#pkgBody").innerHTML = body;
+  const head = $("#pkgHead"); head.classList.remove("swap"); void head.offsetWidth; head.classList.add("swap");
+  placePkgInk();
+  countPrices();
 }
+// Indicador de pestaña que se desliza de la anterior a la nueva
+let pkgInkLast = null;
+function placePkgInk() {
+  const tabs = $("#pkgTabs"), on = tabs.querySelector('.pkg-tab[aria-selected="true"]'), ink = tabs.querySelector(".pkg-tabs-ink");
+  if (!on || !ink || !on.offsetWidth) return;
+  const to = { x: on.offsetLeft, y: on.offsetTop, w: on.offsetWidth, h: on.offsetHeight };
+  const set = r => { ink.style.transform = `translate(${r.x}px, ${r.y}px)`; ink.style.width = r.w + "px"; ink.style.height = r.h + "px"; };
+  if (pkgInkLast && !calm) { ink.style.transition = "none"; set(pkgInkLast); void ink.offsetWidth; ink.style.transition = ""; }
+  set(to); pkgInkLast = to;
+}
+addEventListener("resize", () => { if (!$("#paquetes").hidden) { pkgInkLast = null; placePkgInk(); } });
+// Los precios suben desde cero, con el mismo formato (1.900.000 o 1,450)
+function countPrices() {
+  if (calm) return;
+  $$("#pkgBody [data-count]").forEach((el, k) => {
+    const txt = el.dataset.count, target = +txt.replace(/\D/g, ""), sep = txt.includes(".") ? "de-DE" : "en-US";
+    if (!target) return;
+    const t0 = performance.now() + 150 + k * 110, dur = 1100;
+    const tick = now => {
+      const q = Math.min(1, Math.max(0, (now - t0) / dur)), e = 1 - Math.pow(1 - q, 3);
+      const step = target >= 1e5 ? 1000 : 1;
+      el.textContent = "$" + (Math.round(target * e / step) * step).toLocaleString(sep);
+      if (q < 1) requestAnimationFrame(tick); else el.textContent = txt;
+    };
+    requestAnimationFrame(tick);
+  });
+}
+// Inclinación suave de las tarjetas siguiendo el cursor
+document.addEventListener("pointermove", e => {
+  const card = e.target.closest && e.target.closest("#pkgBody .pkg");
+  $$("#pkgBody .pkg.tilt").forEach(c => { if (c !== card) { c.classList.remove("tilt"); c.style.removeProperty("--rx"); c.style.removeProperty("--ry"); } });
+  if (!card || calm || e.pointerType !== "mouse") return;
+  const r = card.getBoundingClientRect();
+  card.classList.add("tilt");
+  card.style.setProperty("--ry", ((e.clientX - r.left) / r.width - .5) * 7 + "deg");
+  card.style.setProperty("--rx", -((e.clientY - r.top) / r.height - .5) * 5 + "deg");
+  card.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%");
+  card.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%");
+});
 
 const PROCESS = {
   es: [["Descubrir", "Una llamada para entender tu marca, tu público y tus objetivos."], ["Proponer", "Te envío propuesta, tiempos y cotización clara. Sin sorpresas."], ["Crear", "Concepto, diseño y rondas de ajustes contigo en cada etapa."], ["Entregar", "Archivos finales organizados y listos para usar en todo formato."]],
@@ -1283,6 +1386,7 @@ function openPkg() {
   pkgLastFocus = document.activeElement;
   pkgOv.hidden = false; document.body.style.overflow = "hidden";
   pkgOv.scrollTop = 0; pkgOv.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+  pkgInkLast = null; renderPricing();   // vuelve a correr la entrada animada, el indicador y el conteo de precios
   if (location.hash !== "#paquetes") history.replaceState(null, "", "#paquetes");
   pkgOv.querySelector(".pkg-close").focus();
 }
