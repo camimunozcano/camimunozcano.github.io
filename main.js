@@ -43,6 +43,63 @@ const CATEGORIES = [
         en: { title: "Torregroza & Jara · Brand guidelines", desc: "Brand system for a law firm: logo usage, grid, color, typography and applications." } }
     ]
   },
+  /* ---------- EDICIÓN DE VIDEO (pestañas por tipo; o: "v" vertical en celular, "h" horizontal en ventana de edición) ---------- */
+  {
+    id: "video", type: "video",
+    es: { name: "Edición de video", desc: "Sets en vivo, motion graphics, video de producto y clips de podcast: ritmo, color y narrativa para que cada segundo cuente. Sube el volumen.", note: "sube el volumen ♪" },
+    en: { name: "Video editing", desc: "Live sets, motion graphics, product videos and podcast clips: pacing, color and storytelling so every second counts. Turn the sound up.", note: "sound on ♪" },
+    groups: [
+      { id: "vid-sets",
+        es: { name: "Sets en vivo", desc: "LEX para NODO: un set de 47 minutos editado a cuatro cámaras sincronizadas con el audio de la mezcladora, y seis reels con estilos distintos." },
+        en: { name: "Live sets", desc: "LEX for NODO: a 47-minute set edited across four cameras synced to the mixer audio, plus six reels, each with its own style." },
+        projects: [
+          { id: "lex-set", o: "h", client: "NODO", year: "2026",
+            es: { title: "LEX · Set completo", desc: "Fragmento del set: cuatro cámaras, color por momentos de la mezcla, doble exposición y cortes al ritmo de los drops." },
+            en: { title: "LEX · Full set", desc: "Excerpt of the set: four cameras, color by moments in the mix, double exposure and cuts on the drops." } },
+          { id: "lex-reels", o: "v", client: "nodo.collective", year: "2026",
+            items: [["lex-drop", "El drop", "The drop"], ["lex-atmosfera", "Atmósfera", "Atmosphere"], ["lex-split", "Split", "Split"], ["lex-vhs", "VHS", "VHS"], ["lex-ritmo", "Ritmo", "Rhythm"], ["lex-manos", "Manos", "Hands"]],
+            es: { title: "LEX · 6 reels", desc: "Seis reels del mismo set, cada uno con su estilo: el drop, doble exposición, pantalla dividida, VHS, montaje al ritmo y primeros planos de la consola." },
+            en: { title: "LEX · 6 reels", desc: "Six reels from the same set, each with its own style: the drop, double exposure, split screen, VHS, beat-cut montage and deck close-ups." } }
+        ] },
+      { id: "vid-motion",
+        es: { name: "Motion graphics", desc: "Piezas animadas para el conversatorio In.Voice de VC Models: presentación de panelistas en 4K e invitación con tipografía animada." },
+        en: { name: "Motion graphics", desc: "Animated pieces for VC Models' In.Voice talk: 4K panelist intros and an invitation with animated type." },
+        projects: [
+          { id: "vc-panelistas", o: "h", client: "VC Models", year: "2023",
+            items: [["vc-panelistas-exito", "Éxito", "Success"], ["vc-panelistas-experiencia", "Experiencia", "Experience"]],
+            es: { title: "In.Voice · Panelistas", desc: "Presentación de panelistas con partículas doradas, recorte de figura y tipografía animada." },
+            en: { title: "In.Voice · Panelists", desc: "Panelist intros with golden particles, cut-out figures and animated type." } },
+          { id: "vc-invitacion", o: "v", client: "vcmodels", year: "2023",
+            es: { title: "In.Voice · Invitación", desc: "Invitación animada: la tipografía dorada se construye sobre negro." },
+            en: { title: "In.Voice · Invitation", desc: "Animated invitation: golden type builds itself on black." } }
+        ] },
+      { id: "vid-producto",
+        es: { name: "Producto y marcas", desc: "Video de servicio y producto para Xtreme Hardware Lab y recorridos de interiores para MeuLar." },
+        en: { name: "Product & brands", desc: "Service and product videos for Xtreme Hardware Lab and interior walkthroughs for MeuLar." },
+        projects: [
+          { id: "xhl-sony", o: "h", client: "Xtreme Hardware Lab", year: "2022",
+            es: { title: "Xtreme Lab · Cámara Sony", desc: "Reparación de una cámara contada en planos detalle, con ritmo y sonido del proceso." },
+            en: { title: "Xtreme Lab · Sony camera", desc: "A camera repair told in close-ups, with pacing and process sound." } },
+          { id: "xhl-reels", o: "v", client: "xtremelab.hardware", year: "2022",
+            items: [["xhl-chip", "Cambio de chip", "Chip swap"], ["xhl-reballing", "Reballing", "Reballing"], ["xhl-tarjeta", "Tarjeta de video", "Graphics card"]],
+            es: { title: "Xtreme Lab · Reels de servicio", desc: "Tres servicios técnicos contados en planos macro, de principio a fin y en menos de dos minutos." },
+            en: { title: "Xtreme Lab · Service reels", desc: "Three technical services told in macro shots, start to finish, in under two minutes." } },
+          { id: "meular-reels", o: "v", client: "meular", year: "2024",
+            items: [["meular-dreaming", "Dreaming", "Dreaming"], ["meular-apto", "Apto de 30 m²", "30 m² apartment"]],
+            es: { title: "MeuLar · Interiores", desc: "Recorrido de un apartamento terminado y tips para espacios pequeños, con subtítulos animados." },
+            en: { title: "MeuLar · Interiors", desc: "A finished-apartment walkthrough and small-space tips, with animated captions." } }
+        ] },
+      { id: "vid-podcast",
+        es: { name: "Podcast", desc: "Clips verticales para Juan Bustos Podcast: el mejor momento de cada episodio con subtítulos dinámicos." },
+        en: { name: "Podcast", desc: "Vertical clips for Juan Bustos Podcast: the best moment of each episode with dynamic captions." },
+        projects: [
+          { id: "jb-clips", o: "v", client: "juanbustospodcast", year: "2024",
+            items: [["jb-reel3", "Episodio 76", "Episode 76"], ["jb-lalucero", "La Lucero", "La Lucero"], ["jb-reel1", "Episodio 76 · 2", "Episode 76 · 2"]],
+            es: { title: "Juan Bustos · Clips", desc: "Tres clips con subtítulos palabra por palabra, a dos cámaras y con gancho en los primeros segundos." },
+            en: { title: "Juan Bustos · Clips", desc: "Three clips with word-by-word captions, two cameras and a hook in the first seconds." } }
+        ] }
+    ]
+  },
   {
     id: "carousels", type: "feed",
     es: { name: "Carruseles", desc: "Carruseles que cuentan una historia en cada deslizada: ritmo, continuidad visual y un cierre que invita a actuar.", note: "desliza →" },
@@ -164,6 +221,20 @@ const CATEGORIES = [
     ]
   }
 ];
+// Videos: cada id tiene su archivo en assets/video/edicion y su póster en assets/img/video
+CATEGORIES.filter(c => c.groups).forEach(c => {
+  // Un proyecto con items agrupa varios videos en una sola tarjeta (se reproducen seguidos)
+  c.groups.forEach(g => g.projects.forEach(p => {
+    const ids = p.items ? p.items.map(i => i[0]) : [p.id];
+    Object.assign(p, {
+      videos: ids.map(id => `assets/video/edicion/${id}.mp4`), images: ids.map(id => `assets/img/video/${id}.jpg`),
+      names: p.items ? { es: p.items.map(i => i[1]), en: p.items.map(i => i[2]) } : null,
+      frame: p.o === "h" ? "player" : "reel", behance: p.behance || "https://www.behance.net/camilamunoz1"
+    });
+    p.video = p.videos[0];
+  }));
+  c.projects = c.groups.flatMap(g => g.projects);
+});
 
 /* ---------- SERVICIOS, PROCESO, PERFIL ---------- */
 const SERVICES = [
@@ -616,7 +687,26 @@ function getInitialLang() {
 /* =========================================================
    CARD TEMPLATES (vistas previas animadas)
    ========================================================= */
-const IG_ICONS = `<span>♡</span><span>💬</span><span>➤</span><span>🔖</span>`;
+// Ventana tipo editor de video: barra, monitor y línea de tiempo (clips generados a partir del id)
+function playerWin(p, media, big = false) {
+  let h = 0; for (const ch of p.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const rnd = () => (h = (h * 1103515245 + 12345) >>> 0) / 4294967296;
+  const clips = (n, min, max, gap) => { let out = "", left = 0; for (let k = 0; k < n && left < 100; k++) {
+    const w = Math.min(100 - left, min + rnd() * (max - min)); out += `<i style="left:${left.toFixed(1)}%;width:${(w - .4).toFixed(1)}%"></i>`; left += w + (gap ? rnd() * gap : 0); } return out; };
+  return `
+    <div class="pr-win${big ? " vf player" : ""}">
+      <div class="pr-bar"><span class="br-dots"><i></i><i></i><i></i></span><span class="pr-name">${esc(p.id)}.mp4</span><span class="pr-meta">1080p · ${p.client === "NODO" ? "25" : "30"} fps</span></div>
+      <div class="pr-view">${media}</div>
+      <div class="pr-tl">
+        <div class="pr-ruler"></div>
+        <div class="pr-track v2"><b>V2</b><span>${clips(4, 6, 14, 22)}</span></div>
+        <div class="pr-track v1"><b>V1</b><span>${clips(12, 5, 16, 0)}</span></div>
+        <div class="pr-track a1"><b>A1</b><span><i style="left:0;width:100%"></i></span></div>
+        <span class="pr-head"></span>
+      </div>
+    </div>`;
+}
+const IG_ICONS =`<span>♡</span><span>💬</span><span>➤</span><span>🔖</span>`;
 
 const cardTpl = {
   ai: (p) => `
@@ -665,7 +755,8 @@ const cardTpl = {
   reel: (p) => `
     <button class="pcard" data-open="${p.id}" data-cursor="${t("cat.play")}">
       <div class="phone reel"><div class="scr">
-        ${isMp4(p.video) && p.id === "glimmer-reel"
+        ${p.o ? `<div class="slides live">${liveVideo(p)}</div>${p.videos.length > 1 ? `<span class="vid-count">▶ ${p.videos.length} videos</span>` : ""}`
+          : isMp4(p.video) && p.id === "glimmer-reel"
           ? `<div class="slides live"><video src="${p.video}" muted loop playsinline autoplay preload="metadata" poster="${p.images[0]}"></video></div>`
           : `<div class="slides" data-preview="${p.id}">${imgs(p.images, 2)}</div><span class="play">▶</span>`}
         <div class="reel-ui"><span class="top">Reels</span>
@@ -691,6 +782,13 @@ const cardTpl = {
         <div class="mail-head"><div class="subj">${esc(p[lang].subject)}</div><div class="from"><i>G</i>${esc(p.client)} </div></div>
         <div class="mail-body"><img src="${p.images[0]}" alt="" loading="lazy"></div>
       </div>
+      <div class="pcard-cap"><h3>${esc(p[lang].title)}</h3><p>${esc(p[lang].desc)}</p></div>
+    </button>`,
+
+  // Video horizontal: ventana de edición con línea de tiempo que avanza con el video
+  player: (p) => `
+    <button class="pcard pr-card" data-open="${p.id}" data-cursor="${t("cat.play")}">
+      ${playerWin(p, liveVideo(p))}
       <div class="pcard-cap"><h3>${esc(p[lang].title)}</h3><p>${esc(p[lang].desc)}</p></div>
     </button>`,
 
@@ -757,7 +855,20 @@ function renderCategory(c, i) {
       <p class="soc-desc">${esc(g[lang].desc)}</p>
       <div class="h-scroll"><div class="phones">${g.projects.map(cardTpl[g.type]).join("")}</div></div>
     </div>`).join("")}`;
-  if (c.type === "web") body = `<div class="web-grid">${c.projects.map(p => cardTpl[p.frame](p)).join("")}</div>`;
+  // Video: pestañas por tipo; horizontales en ventana de edición, verticales en celular
+  if (c.type === "video") body = `
+    ${tabsBar(c.groups.map(g => ({ id: g.id, name: g[lang].name, thumb: g.projects[0].images[0] })))}
+    ${c.groups.map((g, k) => {
+      const hs = g.projects.filter(p => p.o === "h"), vs = g.projects.filter(p => p.o === "v");
+      return `
+    <div class="soc-panel vid-panel${k ? "" : " on"}" role="tabpanel" data-panel="${g.id}"${k ? " hidden" : ""}>
+      <p class="soc-desc">${esc(g[lang].desc)}</p>
+      <div class="vid-mix${hs.length && vs.length ? "" : " solo"}">
+        ${hs.map(cardTpl.player).join("")}
+        ${vs.length ? `<div class="h-scroll"><div class="phones">${vs.map(cardTpl.reel).join("")}</div></div>` : ""}
+      </div>
+    </div>`; }).join("")}`;
+  if (c.type === "web") body =`<div class="web-grid">${c.projects.map(p => cardTpl[p.frame](p)).join("")}</div>`;
   if (c.type === "print") body = `<div class="paper-grid">${c.projects.map(cardTpl.print).join("")}</div>`;
   if (c.type === "photo") {
     const p = c.projects[0];
@@ -869,7 +980,32 @@ let previews = [];
 const vio = new IntersectionObserver(es => es.forEach(e => {
   const p = previews.find(x => x.el === e.target); if (p) p.visible = e.isIntersecting;
 }), { threshold: .2 });
+// Videos en vivo dentro de las tarjetas: cargan y suenan en silencio solo mientras se ven
+const liveIO = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting && !viewerOpen) {
+    if (!v.src) { v.src = v.dataset.src; }
+    v.play().catch(() => {});
+  } else v.pause();
+}), { threshold: .35 });
+// Video de tarjeta: si el proyecto tiene varios, pasan uno tras otro (sin loop)
+function liveVideo(p) {
+  const many = p.videos.length > 1;
+  return `<video data-live data-src="${p.videos[0]}"${many ? ` data-list="${p.videos.join("|")}"` : " loop"} muted playsinline preload="none" poster="${p.images[0]}"></video>`;
+}
+function setupLiveVideos() {
+  $$("video[data-live]").forEach(v => {
+    liveIO.observe(v);
+    if (v.dataset.list) v.addEventListener("ended", () => {
+      const list = v.dataset.list.split("|"), k = (list.indexOf(v.getAttribute("src")) + 1) % list.length;
+      v.src = list[k]; v.play().catch(() => {});
+    });
+    const win = v.closest(".pr-win");
+    if (win) v.addEventListener("timeupdate", () => { if (v.duration) win.style.setProperty("--p", (v.currentTime / v.duration).toFixed(4)); });
+  });
+}
 function setupPreviews() {
+  setupLiveVideos();
   previews.forEach(p => vio.unobserve(p.el));
   previews = $$("[data-preview]").map((el, k) => {
     const p = { el, i: 0, n: el.children.length, kind: el.dataset.kind, visible: false, next: performance.now() + 1800 + k * 450 };
@@ -978,7 +1114,7 @@ const frameTpl = {
   reel: (p) => `
     <div class="vf phone reel"><div class="scr">
       <div class="v-slides">${isMp4(p.video)
-        ? `<video class="on" src="${p.video}" controls autoplay loop playsinline poster="${p.images[0]}"></video>`
+        ? `<video class="on" src="${p.video}" controls autoplay${p.videos && p.videos.length > 1 ? "" : " loop"} playsinline poster="${p.images[0]}"></video>`
         : `<iframe class="on" src="${p.video}" title="${esc(p[lang].title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`}</div>
     </div></div>`,
   browser: (p) => `
@@ -995,6 +1131,7 @@ const frameTpl = {
         <div class="mail-body"><img src="${p.images[0]}" alt="${esc(p[lang].title)}"></div>
       </div>
     </div>`,
+  player: (p) => playerWin(p, `<video src="${p.video}" controls autoplay playsinline poster="${p.images[0]}"></video>`, true),
   print: () => `<div class="vf print"><div class="v-slides"></div></div>`,
   photo: () => `<div class="vf photo"><div class="v-slides"></div>
     <div class="vfinder"><i></i><i></i><i></i><i></i><span class="rec">REC</span><span class="focus"></span><span class="meta"><span>ISO 200</span><span>f/2.8</span><span>1/125</span></span></div></div>`
@@ -1011,16 +1148,23 @@ function openViewer(id, start = 0) {
   $("#vDesc").textContent = p[lang].desc;
   $("#vBehance").href = p.behance;
   V.stage.innerHTML = frameTpl[cur.type](p);
+  const sv = V.stage.querySelector("video");
+  if (sv) sv.play().catch(() => { sv.muted = true; sv.play().catch(() => {}); });
+  const pv = V.stage.querySelector(".pr-win video");
+  if (pv) pv.addEventListener("timeupdate", () => { if (pv.duration) pv.closest(".pr-win").style.setProperty("--p", (pv.currentTime / pv.duration).toFixed(4)); });
   const slides = V.stage.querySelector(".v-slides");
-  const multi = cur.type !== "reel" && cur.type !== "mail" && p.images.length > 1;
+  const multi = cur.type !== "mail" && p.images.length > 1 && (cur.type !== "reel" || !!p.videos);
+  if (sv && p.videos && p.videos.length > 1) sv.addEventListener("ended", () => go(idx + 1, 1));
   if (slides && !slides.children.length) slides.innerHTML = p.images.map(s => `<img src="${s}" alt="${esc(p[lang].title)}" draggable="false">`).join("");
   V.thumbs.innerHTML = multi ? p.images.map((s, i) => `<button data-i="${i}" aria-label="${i + 1}"><img src="${s}" alt="" loading="lazy"></button>`).join("") : "";
-  $("#vPrev").hidden = $("#vNext").hidden = $("#vPlay").hidden = !multi;
+  $("#vPrev").hidden = $("#vNext").hidden = !multi;
+  $("#vPlay").hidden = !multi || !!p.videos;
   $("#vCount").hidden = !multi;
+  $$("video[data-live]").forEach(v => v.pause());
   V.el.hidden = false; viewerOpen = true;
   document.body.style.overflow = "hidden";
   cursor.classList.remove("big");
-  playing = multi && !reduced;
+  playing = multi && !reduced && !p.videos;
   go(start, 0);
   $("#vClose").focus();
 }
@@ -1037,6 +1181,12 @@ function go(n, dir = 1) {
   const bars = $("#vBars"); if (bars) [...bars.children].forEach((b, i) => { b.className = i < idx ? "done" : i === idx ? "on" : ""; b.style.setProperty("--dur", DUR + "ms"); b.style.animationPlayState = ""; });
   const dots = $("#vDots"); if (dots) [...dots.children].forEach((d, i) => d.classList.toggle("on", i === idx));
   const layers = $("#vLayers"); if (layers) [...layers.children].forEach((l, i) => l.classList.toggle("on", i === idx));
+  // Proyectos de video con varios archivos: cambia el video y el subtítulo
+  if (p.videos && p.videos.length > 1) {
+    const v = V.stage.querySelector("video");
+    if (v && v.getAttribute("src") !== p.videos[idx]) { v.src = p.videos[idx]; v.poster = p.images[idx]; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); }
+    $("#vTitle").textContent = `${p[lang].title} · ${p.names[lang][idx]}`;
+  }
   if (cur.type === "feed" && dir !== 0) { const h = $("#vHeart"); if (h && Math.random() < .35) { h.classList.remove("go"); void h.offsetWidth; h.classList.add("go"); } }
   schedule();
 }
@@ -1056,6 +1206,7 @@ function closeViewer() {
   clearTimeout(timer); viewerOpen = false; cur = null;
   V.el.hidden = true; V.stage.innerHTML = ""; V.thumbs.innerHTML = "";
   document.body.style.overflow = "";
+  $$("video[data-live]").forEach(v => { liveIO.unobserve(v); liveIO.observe(v); });
   if (lastFocus) lastFocus.focus({ preventScroll: true });
 }
 
