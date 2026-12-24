@@ -362,9 +362,11 @@ html[lang="es"] .lang [data-lang="es"], html[lang="en"] .lang [data-lang="en"] {
 .site { grid-column: 1 / -1; margin-bottom: clamp(20px, 3vw, 44px); }
 .site-shot { position: relative; display: block; width: 100%; padding: 0 0 clamp(18px, 3vw, 44px); border: 0; background: none; text-align: left; color: inherit; cursor: pointer; }
 .site-shot .browser, .site-shot .br-view { display: block; }
+.site-shot .br-view { background: #032b22; }
 .site-shot .br-bar { display: flex; }
 .site-shot .slides { position: absolute; inset: 0; display: block; }
-.site-phone { position: absolute; right: clamp(10px, 3vw, 44px); bottom: 0; width: 17%; aspect-ratio: 390 / 844; border-radius: clamp(12px, 2vw, 28px); border: clamp(3px, .5vw, 7px) solid #0e0e0e; background: #0e0e0e; overflow: hidden; box-shadow: 0 30px 50px -18px rgba(0, 0, 0, .75); }
+.site-shot video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.site-phone { position: absolute; right: clamp(10px, 3vw, 44px); bottom: 0; width: 14%; aspect-ratio: 390 / 844; border-radius: clamp(12px, 2vw, 28px); border: clamp(3px, .5vw, 7px) solid #0e0e0e; background: #0e0e0e; overflow: hidden; box-shadow: 0 30px 50px -18px rgba(0, 0, 0, .75); }
 .site-phone img { width: 100%; height: 100%; object-fit: cover; }
 .site-cap { display: flex; justify-content: space-between; align-items: center; gap: 28px; margin-top: 22px; }
 .site-cap h3 { font-family: var(--f-display); letter-spacing: -.02em; line-height: 1.2; font-size: clamp(1.4rem, 2.4vw, 2rem); margin: 0; }
@@ -713,8 +715,8 @@ html, body { overflow-x: clip; }
 /* frame sizing inside viewer */
 .vf { --h: calc(100dvh - 210px); }
 .v-slides { position: relative; width: 100%; height: 100%; overflow: hidden; }
-.v-slides > img, .v-slides > iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .6s ease, transform .6s var(--ease); transform: translateX(var(--from, 40px)); border: 0; }
-.v-slides > .on { opacity: 1; transform: none; }
+.v-slides > img, .v-slides > iframe, .v-slides > video[data-clip] { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .6s ease, transform .6s var(--ease); transform: translateX(var(--from, 40px)); border: 0; }
+.v-slides > .on, .v-slides > video[data-clip].on { opacity: 1; transform: none; }
 .vf.phone { width: auto; height: min(var(--h), 820px); aspect-ratio: 9 / 18.8; rotate: 0deg !important; translate: none !important; }
 .vf .scr > .v-slides, .vf .ig-post > .v-slides, .vf .br-view > .v-slides { position: absolute; inset: 0; width: auto; height: auto; }
 .vf.phone .v-slides > img { object-fit: cover; }
@@ -757,7 +759,8 @@ html, body { overflow-x: clip; }
 .vfinder .focus { position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; translate: -50% -50%; border: 1.5px solid var(--lime); animation: focus 3s ease-in-out infinite; }
 @keyframes focus { 0%, 100% { scale: 1.3; opacity: 0; } 30%, 70% { scale: 1; opacity: 1; } }
 .vf.reel iframe, .vf.reel video { opacity: 1; transform: none; }
-.v-slides > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
+.v-slides > video[data-clip] { object-fit: contain; background: none; }
+.v-slides > video:not([data-clip]) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
 .reel .slides.live { filter: none; }
 .reel .slides.live video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 

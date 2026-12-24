@@ -187,10 +187,11 @@ const CATEGORIES = [
     es: { name: "Web y email", desc: "Tiendas en línea, banners y email marketing que convierten: jerarquía clara, producto protagonista y llamados a la acción.", note: "clic aquí ↓" },
     en: { name: "Web & email", desc: "Online stores, banners and email marketing that convert: clear hierarchy, hero product and strong calls to action.", note: "click here ↓" },
     projects: [
-      { id: "donabel-web", frame: "site", client: "cafedonabel.com", year: "2026", url: "https://cafedonabel.com", behance: "https://www.behance.net/camilamunoz1", images: L("donabel-web", 10),
+      { id: "donabel-web", frame: "site", client: "cafedonabel.com", year: "2026", url: "https://cafedonabel.com", behance: "https://www.behance.net/camilamunoz1", images: ["01", "04", "07", "05", "02", "03", "06", "08", "09", "11"].map(n => `assets/img/donabel-web/${n}.jpg`),
+        clips: { 0: "assets/video/donabel-web/metodos.mp4", 4: "assets/video/donabel-web/molienda.mp4", 5: "assets/video/donabel-web/familia.mp4" },
         phone: ["01", "02", "03", "04", "05"].map(n => `assets/img/donabel-web/cel-${n}.jpg`),
-        es: { title: "Café Don Abel · Tienda en línea", desc: "Tienda completa para un café de origen del Huila: catálogo, kits, una caja que armas a tu gusto y una escuela para aprender a prepararlo. Pensada para comprar desde el celular." },
-        en: { title: "Café Don Abel · Online store", desc: "A complete store for a single-origin coffee from Huila: catalog, kits, a build-your-own box and a school that teaches you how to brew it. Designed for buying on your phone." } },
+        es: { title: "Café Don Abel · Tienda y escuela de café", desc: "Una tienda que también es escuela: siete métodos en 3D que preparas paso a paso, guía de molienda interactiva y una ruleta para conocer cada café." },
+        en: { title: "Café Don Abel · Online store & coffee school", desc: "A store that is also a school: seven brewing methods in 3D to follow step by step, an interactive grind guide and a dial to meet each coffee." } },
       { id: "glimmer-web", frame: "browser", client: "glimmer.co", year: "2026", behance: BE + "257386965", images: L("glimmer-web", 1),
         es: { title: "Banner web", desc: "Banner principal para el sitio web de la colección Glimmer." },
         en: { title: "Web banner", desc: "Hero banner for the Glimmer collection website." } },
@@ -848,7 +849,7 @@ const cardTpl = {
       <button class="site-shot" data-open="${p.id}" data-cursor="${t("cat.view")}" aria-label="${esc(p[lang].title)}">
         <span class="browser">
           <span class="br-bar"><span class="br-dots"><i></i><i></i><i></i></span><span class="br-url">https://${esc(p.client)}</span></span>
-          <span class="br-view"><span class="slides" data-preview="${p.id}">${imgs(p.images, 8)}</span></span>
+          <span class="br-view"><video data-live data-src="${p.clips[0]}" loop muted playsinline preload="none" poster="${p.images[0]}"></video></span>
         </span>
         <span class="site-phone"><span class="slides" data-preview="${p.id}">${imgs(p.phone, 5)}</span></span>
       </button>
@@ -1249,7 +1250,11 @@ function openViewer(id, start = 0) {
   const slides = V.stage.querySelector(".v-slides");
   const multi = cur.type !== "mail" && p.images.length > 1 && (cur.type !== "reel" || !!p.videos);
   if (sv && p.videos && p.videos.length > 1) sv.addEventListener("ended", () => go(idx + 1, 1));
-  if (slides && !slides.children.length) slides.innerHTML = p.images.map(s => `<img src="${s}" alt="${esc(p[lang].title)}" draggable="false">`).join("");
+  if (slides && !slides.children.length) slides.innerHTML = p.images.map((s, i) => p.clips?.[i]
+    ? `<video data-clip src="${p.clips[i]}" muted playsinline preload="${i ? "metadata" : "auto"}" poster="${s}"></video>`
+    : `<img src="${s}" alt="${esc(p[lang].title)}" draggable="false">`).join("");
+  // al conocer cuánto dura el clip que está en pantalla, se ajusta el tiempo
+  if (slides) slides.querySelectorAll("video[data-clip]").forEach(v => v.addEventListener("loadedmetadata", () => { if (v.classList.contains("on")) schedule(); }));
   V.thumbs.innerHTML = multi ? p.images.map((s, i) => `<button data-i="${i}" aria-label="${i + 1}"><img src="${s}" alt="" loading="lazy"></button>`).join("") : "";
   $("#vPrev").hidden = $("#vNext").hidden = !multi;
   $("#vPlay").hidden = !multi || !!p.videos;
@@ -1267,8 +1272,9 @@ function go(n, dir = 1) {
   if (!cur) return;
   const p = cur.p, total = p.images.length;
   idx = (n + total) % total;
-  const slides = V.stage.querySelectorAll(".v-slides > img");
-  slides.forEach((s, i) => { s.style.setProperty("--from", (dir < 0 ? -40 : 40) + "px"); s.classList.toggle("on", i === idx); });
+  const slides = V.stage.querySelectorAll(".v-slides > img, .v-slides > video[data-clip]");
+  slides.forEach((s, i) => { s.style.setProperty("--from", (dir < 0 ? -40 : 40) + "px"); s.classList.toggle("on", i === idx);
+    if (s.dataset.clip !== undefined) { if (i === idx) { s.currentTime = 0; s.play().catch(() => {}); } else s.pause(); } });
   V.thumbs.querySelectorAll("button").forEach((b, i) => b.classList.toggle("on", i === idx));
   const on = V.thumbs.querySelector("button.on"); if (on) on.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
   $("#vCount").textContent = `${pad(idx + 1)} / ${pad(total)}`;
@@ -1292,8 +1298,10 @@ function schedule() {
   $("#vPlay").setAttribute("aria-label", playing ? "Pausar" : "Reproducir");
   const bars = $("#vBars"); if (bars) [...bars.children].forEach(b => b.style.animationPlayState = playing ? "running" : "paused");
   if (!playing) { V.prog.style.width = "0"; return; }
-  V.prog.style.width = ""; V.prog.style.setProperty("--dur", DUR + "ms"); V.prog.classList.add("run");
-  timer = setTimeout(() => go(idx + 1, 1), DUR);
+  V.prog.style.width = ""; // un clip se queda en pantalla lo que dura
+  const clip = V.stage.querySelector("video[data-clip].on"), dur = clip ? (clip.duration || 8) * 1000 : DUR;
+  V.prog.style.setProperty("--dur", dur + "ms"); V.prog.classList.add("run");
+  timer = setTimeout(() => go(idx + 1, 1), dur);
 }
 
 function closeViewer() {
