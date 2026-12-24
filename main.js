@@ -25,17 +25,17 @@ const CATEGORIES = [
         es: { title: "Vabes · Identidad de marca", desc: "Identidad visual de la estrategia a la entrega final: logotipo, paleta, tipografía, merch, stickers y stand de marca." },
         en: { title: "Vabes · Brand identity", desc: "Visual identity from strategy to final delivery: logo, palette, typography, merch, stickers and brand booth." } },
       { id: "donabel", client: "Café Don Abel", year: "2026", behance: "https://www.behance.net/camilamunoz1",
-        swatches: ["#173f31", "#f4ecdb", "#c99d6c", "#3b2112"], images: L("donabel", 5),
-        es: { title: "Café Don Abel · Identidad de marca", desc: "Marca para un café de origen de Pitalito, Huila: logotipo orgánico, etiqueta con la ficha de la finca, empaque y papelería." },
-        en: { title: "Café Don Abel · Brand identity", desc: "Brand for a single-origin coffee from Pitalito, Huila: organic logo, label with the farm's details, packaging and stationery." } },
+        swatches: ["#0b3b24", "#f3e9cf", "#c01f2e", "#e5b24a"], wide: true, images: L("donabel-manual", 27),
+        es: { title: "Café Don Abel · Manual de marca", desc: "Marca y manual para un café de origen del Huila que rinde homenaje a dos Abeles: historia, voz, logotipo, mascota, color, tipografía, empaque, redes y web." },
+        en: { title: "Café Don Abel · Brand guidelines", desc: "Brand and guidelines for a single-origin coffee from Huila that honors two men named Abel: story, voice, logo, mascot, color, typography, packaging, social media and web." } },
       { id: "ocre", client: "Ocre", year: "2026", behance: "https://www.behance.net/camilamunoz1",
         swatches: ["#2a2622", "#f6f1e8", "#c8a96a", "#8a3b1e"], images: L("ocre", 7),
         es: { title: "Ocre · Identidad de marca", desc: "Identidad para una marca de diseño de mobiliario en mármol: logotipo de líneas finas, versiones sobre mármol, placa en latón, papelería y catálogo." },
         en: { title: "Ocre · Brand identity", desc: "Identity for a marble furniture design brand: fine-line logo, marble versions, brass plaque, stationery and catalogue." } },
       { id: "nodo", client: "NODO", year: "2026", behance: "https://www.behance.net/camilamunoz1",
-        swatches: ["#0b0b0b", "#f2f2f2", "#6d3cf0", "#3c8cff"], images: L("nodo", 5),
-        es: { title: "NODO · Identidad de marca", desc: "Marca para un colectivo de fiestas techno: logotipo modular, variantes en movimiento, pósters, boletería, manillas y merch." },
-        en: { title: "NODO · Brand identity", desc: "Brand for a techno party collective: modular logo, motion variants, posters, tickets, wristbands and merch." } },
+        swatches: ["#0d0e0c", "#ece7dc", "#2e3a27", "#cdee3f"], wide: true, images: L("nodo-manual", 13),
+        es: { title: "NODO · Manual de marca", desc: "Manual para un colectivo de música electrónica, mitad productora cultural y mitad medio audiovisual: concepto, voz, logotipo, color por temporada, tipografía, imagen en duotono y piezas para redes." },
+        en: { title: "NODO · Brand guidelines", desc: "Guidelines for an electronic music collective, part cultural producer and part audiovisual outlet: concept, voice, logo, seasonal color, typography, duotone imagery and social media pieces." } },
       { id: "manual", client: "Torregroza & Jara", year: "2022", behance: BE + "147782541",
         swatches: ["#111111", "#d4af37", "#f3f0ea", "#7a7a7a"],
         images: M("max_1200_webp", ["440491147782541.62c889e8968ad.jpg", "bb5e93147782541.62c889e895945.jpg", "f46d4a147782541.62c889e897859.jpg", "a850d6147782541.62c889e89465e.jpg", "30773b147782541.62c889e895dce.jpg", "e30d4f147782541.62c889e897d2e.jpg", "feeaa5147782541.62c889e896481.jpg", "522ec1147782541.62c889e896f25.jpg", "7ee9ba147782541.62c889e897431.jpg", "7d01ba147782541.62c889e894b8c.jpg", "336102147782541.62c889e89528a.jpg"]),
@@ -124,6 +124,9 @@ const CATEGORIES = [
     es: { name: "Posts para redes", desc: "Parrillas de feed con una línea gráfica que hace reconocible a la marca en cada scroll.", note: "doble tap ♥" },
     en: { name: "Social posts", desc: "Feed grids with a visual system that makes the brand recognizable in every scroll.", note: "double tap ♥" },
     projects: [
+      { id: "donabel-posts", client: "cafe_donabel", year: "2026", ratio: "r45", behance: "https://www.behance.net/camilamunoz1", images: L("donabel-posts", 15),
+        es: { title: "Café Don Abel · Feed", desc: "Publicaciones para el lanzamiento de un café del Huila: títulos grandes, fotos en duotono y humor de familia." },
+        en: { title: "Café Don Abel · Feed", desc: "Launch posts for a coffee from Huila: big headlines, duotone photos and family humor." } },
       { id: "casa-posts", client: "lacasadellado", year: "2025", ratio: "r45", behance: BE + "225199805", images: L("casa-posts", 12),
         es: { title: "La Casa del Lado · Feed", desc: "Feed irreverente para un restaurante: frases con humor paisa, platos, cocteles y promociones." },
         en: { title: "La Casa del Lado · Feed", desc: "An irreverent restaurant feed: local humor, dishes, cocktails and promos." } },
@@ -140,6 +143,9 @@ const CATEGORIES = [
     es: { name: "Historias", desc: "Historias de Instagram diseñadas para generar interacción: encuestas, ritmo, mensajes cortos y una estética coherente.", note: "toca para ver ✶" },
     en: { name: "Stories", desc: "Instagram stories designed to drive engagement: polls, rhythm, short copy and a consistent look.", note: "tap to view ✶" },
     projects: [
+      { id: "donabel-stories", client: "cafe_donabel", year: "2026", behance: "https://www.behance.net/camilamunoz1", images: L("donabel-stories", 2),
+        es: { title: "Café Don Abel", desc: "Historias de Navidad: “¿Medias o café?” y el último llamado para pedir regalos." },
+        en: { title: "Café Don Abel", desc: "Christmas stories: “Socks or coffee?” and the last call for gift orders." } },
       { id: "vc", client: "vcmodels", year: "2022", behance: BE + "147780739",
         images: M("max_1200_webp", ["bab24a147780739.62c88155dd17e.jpg", "e1b779147780739.62c88155ddd58.jpg", "c7b7a1147780739.62c88155de29a.jpg", "941181147780739.62c88155dd88d.jpg", "6a883b147780739.62c8815656b48.jpg", "e76c23147780739.62c8815656247.jpg", "6e6191147780739.62c8815655247.jpg", "04a19b147780739.62c8815655b52.jpg", "6a5b51147780739.682194bcb16da.jpg", "db7f79147780739.682194bcb082a.jpg", "0e1ac6147780739.682194bcb0df8.jpg", "cbd99e147780739.682194bcb12c8.jpg"]),
         es: { title: "VC Models", desc: "Serie de historias con estética sensual y editorial: fotografía cálida, serif elegante y mensajes que invitan a responder." },
@@ -776,7 +782,7 @@ const IG_ICONS =`<span>♡</span><span>💬</span><span>➤</span><span>🔖</sp
 
 const cardTpl = {
   ai: (p) => `
-    <button class="pcard reveal" data-open="${p.id}" data-cursor="${t("cat.open")}">
+    <button class="pcard reveal${p.wide ? " wide" : ""}" data-open="${p.id}" data-cursor="${t("cat.open")}">
       <div class="aiwin">
         <div class="ai-bar"><span class="ai-logo">Ai</span><span class="ai-menu"><span>File</span><span>Edit</span><span>Object</span><span>Type</span><span>Select</span><span>Effect</span><span>View</span></span><span class="ai-tab">${esc(p.id)}.ai @ 66%</span></div>
         <div class="ai-body">
@@ -1245,7 +1251,7 @@ function go(n, dir = 1) {
   $("#vCount").textContent = `${pad(idx + 1)} / ${pad(total)}`;
   const bars = $("#vBars"); if (bars) [...bars.children].forEach((b, i) => { b.className = i < idx ? "done" : i === idx ? "on" : ""; b.style.setProperty("--dur", DUR + "ms"); b.style.animationPlayState = ""; });
   const dots = $("#vDots"); if (dots) [...dots.children].forEach((d, i) => d.classList.toggle("on", i === idx));
-  const layers = $("#vLayers"); if (layers) [...layers.children].forEach((l, i) => l.classList.toggle("on", i === idx));
+  const layers = $("#vLayers"); if (layers) { [...layers.children].forEach((l, i) => l.classList.toggle("on", i === idx)); const l = layers.children[idx]; layers.scrollTop = l.offsetTop - layers.clientHeight / 2; }
   // Proyectos de video con varios archivos: cambia el video y el subtítulo
   if (p.videos && p.videos.length > 1) {
     const v = V.stage.querySelector("video");

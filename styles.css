@@ -708,7 +708,10 @@ html, body { overflow-x: clip; }
 .vf.phone .ig-post { aspect-ratio: auto; flex: 1; min-height: 0; }
 .vf.phone .story-dur .st-bars i.on::after { animation-duration: var(--dur, 4.5s); }
 .vf.aiwin { width: min(1180px, 100%); height: min(var(--h), 760px); display: flex; flex-direction: column; }
-.vf.aiwin .ai-body { flex: 1; min-height: 0; grid-template-columns: 40px 1fr 160px; }
+.vf.aiwin .ai-body { flex: 1; min-height: 0; grid-template-columns: 40px 1fr 160px; grid-template-rows: minmax(0, 1fr); }
+.vf.aiwin .ai-panel { display: flex; flex-direction: column; min-height: 0; }
+.vf.aiwin .ai-panel ul { overflow: hidden; min-height: 0; position: relative; }
+.vf.aiwin .ai-swatches { flex: none; }
 .vf.aiwin .ai-canvas { padding: 30px; }
 .vf.aiwin .ai-board { width: 100%; height: 100%; aspect-ratio: auto; background: transparent; box-shadow: none; }
 .vf.aiwin .ai-board .v-slides > img { background: transparent; }
@@ -882,6 +885,7 @@ html, body { overflow-x: clip; }
 .ai-single .pcard-cap h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
 .ai-single .pcard-cap p { font-size: .98rem; margin-top: 10px; line-height: 1.6; }
 .ai-single .ai-board { aspect-ratio: 16 / 11; }
+.ai-single .wide .ai-board { aspect-ratio: 16 / 9; }  /* manuales: página completa, sin recortes */
 
 .footer { justify-content: center; text-align: center; }
 
