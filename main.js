@@ -184,9 +184,13 @@ const CATEGORIES = [
   },
   {
     id: "web", type: "web",
-    es: { name: "Web y email", desc: "Banners web y email marketing que convierten: jerarquía clara, producto protagonista y llamados a la acción.", note: "clic aquí ↓" },
-    en: { name: "Web & email", desc: "Web banners and email marketing that convert: clear hierarchy, hero product and strong calls to action.", note: "click here ↓" },
+    es: { name: "Web y email", desc: "Tiendas en línea, banners y email marketing que convierten: jerarquía clara, producto protagonista y llamados a la acción.", note: "clic aquí ↓" },
+    en: { name: "Web & email", desc: "Online stores, banners and email marketing that convert: clear hierarchy, hero product and strong calls to action.", note: "click here ↓" },
     projects: [
+      { id: "donabel-web", frame: "site", client: "cafedonabel.com", year: "2026", url: "https://cafedonabel.com", behance: "https://www.behance.net/camilamunoz1", images: L("donabel-web", 10),
+        phone: ["01", "02", "03", "04", "05"].map(n => `assets/img/donabel-web/cel-${n}.jpg`),
+        es: { title: "Café Don Abel · Tienda en línea", desc: "Tienda completa para un café de origen del Huila: catálogo, kits, una caja que armas a tu gusto y una escuela para aprender a prepararlo. Pensada para comprar desde el celular." },
+        en: { title: "Café Don Abel · Online store", desc: "A complete store for a single-origin coffee from Huila: catalog, kits, a build-your-own box and a school that teaches you how to brew it. Designed for buying on your phone." } },
       { id: "glimmer-web", frame: "browser", client: "glimmer.co", year: "2026", behance: BE + "257386965", images: L("glimmer-web", 1),
         es: { title: "Banner web", desc: "Banner principal para el sitio web de la colección Glimmer." },
         en: { title: "Web banner", desc: "Hero banner for the Glimmer collection website." } },
@@ -669,7 +673,7 @@ const I18N = {
     "hero.m3": ["Español nativo", "Inglés intermedio", "Propuestas en ambos idiomas"],
     "idx.eyebrow": "Índice", "idx.t1": "Mi trabajo,", "idx.t2": "por formato",
     "idx.lead": "Elige una categoría o baja para recorrerlas todas. Cada proyecto se abre en su contexto real: en un celular, en el navegador, en Illustrator o sobre papel.",
-    "cat.eyebrow": "Trabajo", "cat.count1": "proyecto", "cat.countN": "proyectos", "cat.view": "Ver", "cat.play": "Play", "cat.open": "Abrir",
+    "cat.eyebrow": "Trabajo", "cat.count1": "proyecto", "cat.countN": "proyectos", "cat.view": "Ver", "cat.play": "Play", "cat.open": "Abrir", "web.visit": "Visitar la página",
     "photo.cta": "Ver la sesión completa",
     "svc.eyebrow": "Lo que hago", "svc.t1": "Servicios para", "svc.t2": "marcas que quieren destacar",
     "proc.title": "Cómo trabajamos juntos",
@@ -706,7 +710,7 @@ const I18N = {
     "hero.m3": ["Native Spanish", "Intermediate English", "Proposals in both languages"],
     "idx.eyebrow": "Index", "idx.t1": "My work,", "idx.t2": "by format",
     "idx.lead": "Pick a category or scroll through them all. Every project opens in its real context: on a phone, in a browser, in Illustrator or on paper.",
-    "cat.eyebrow": "Work", "cat.count1": "project", "cat.countN": "projects", "cat.view": "View", "cat.play": "Play", "cat.open": "Open",
+    "cat.eyebrow": "Work", "cat.count1": "project", "cat.countN": "projects", "cat.view": "View", "cat.play": "Play", "cat.open": "Open", "web.visit": "Visit the site",
     "photo.cta": "See the full shoot",
     "svc.eyebrow": "What I do", "svc.t1": "Services for", "svc.t2": "brands that want to stand out",
     "proc.title": "How we'll work together",
@@ -837,6 +841,20 @@ const cardTpl = {
       </div></div>
       <div class="pcard-cap"><h3>${esc(p[lang].title)}</h3></div>
     </button>`,
+
+  // Sitio web propio: navegador a todo el ancho con un celular encima y enlace a la página
+  site: (p) => `
+    <article class="site reveal">
+      <button class="site-shot" data-open="${p.id}" data-cursor="${t("cat.view")}" aria-label="${esc(p[lang].title)}">
+        <span class="browser">
+          <span class="br-bar"><span class="br-dots"><i></i><i></i><i></i></span><span class="br-url">https://${esc(p.client)}</span></span>
+          <span class="br-view"><span class="slides" data-preview="${p.id}">${imgs(p.images, 8)}</span></span>
+        </span>
+        <span class="site-phone"><span class="slides" data-preview="${p.id}">${imgs(p.phone, 5)}</span></span>
+      </button>
+      <div class="site-cap"><div><h3>${esc(p[lang].title)}</h3><p>${esc(p[lang].desc)}</p></div>
+        <a class="btn btn-ghost magnetic" href="${p.url}" target="_blank" rel="noopener">${t("web.visit")} ↗</a></div>
+    </article>`,
 
   browser: (p) => `
     <button class="pcard reveal" data-open="${p.id}" data-cursor="${t("cat.view")}">
@@ -1188,6 +1206,11 @@ const frameTpl = {
         ? `<video class="on" src="${p.video}" controls autoplay${p.videos && p.videos.length > 1 ? "" : " loop"} playsinline poster="${p.images[0]}"></video>`
         : `<iframe class="on" src="${p.video}" title="${esc(p[lang].title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`}</div>
     </div></div>`,
+  site: (p) => `
+    <div class="vf browser vf-site">
+      <div class="br-bar"><span class="br-dots"><i></i><i></i><i></i></span><a class="br-url" href="${p.url}" target="_blank" rel="noopener">https://${esc(p.client)} ↗</a></div>
+      <div class="br-view"><div class="v-slides"></div></div>
+    </div>`,
   browser: (p) => `
     <div class="vf browser">
       <div class="br-bar"><span class="br-dots"><i></i><i></i><i></i></span><span class="br-url">https://${esc(p.client)}</span></div>
