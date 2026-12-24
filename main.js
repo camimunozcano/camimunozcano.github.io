@@ -187,8 +187,8 @@ const CATEGORIES = [
     es: { name: "Web y email", desc: "Tiendas en línea, banners y email marketing que convierten: jerarquía clara, producto protagonista y llamados a la acción.", note: "clic aquí ↓" },
     en: { name: "Web & email", desc: "Online stores, banners and email marketing that convert: clear hierarchy, hero product and strong calls to action.", note: "click here ↓" },
     projects: [
-      { id: "donabel-web", frame: "site", client: "cafedonabel.com", year: "2026", url: "https://cafedonabel.com", behance: "https://www.behance.net/camilamunoz1", images: ["01", "04", "07", "05", "02", "03", "06", "08", "09", "11"].map(n => `assets/img/donabel-web/${n}.jpg`),
-        clips: { 0: "assets/video/donabel-web/metodos.mp4", 4: "assets/video/donabel-web/molienda.mp4", 5: "assets/video/donabel-web/familia.mp4" },
+      { id: "donabel-web", frame: "site", client: "cafedonabel.com", year: "2026", url: "https://cafedonabel.com", behance: "https://www.behance.net/camilamunoz1", images: ["06", "07", "01", "05", "02", "03", "08", "09", "11"].map(n => `assets/img/donabel-web/${n}.jpg`),
+        cover: 2, clips: { 2: "assets/video/donabel-web/metodos.mp4", 4: "assets/video/donabel-web/molienda.mp4", 5: "assets/video/donabel-web/familia.mp4" },
         phone: ["01", "02", "03", "04", "05"].map(n => `assets/img/donabel-web/cel-${n}.jpg`),
         es: { title: "Café Don Abel · Tienda y escuela de café", desc: "Una tienda que también es escuela: siete métodos en 3D que preparas paso a paso, guía de molienda interactiva y una ruleta para conocer cada café." },
         en: { title: "Café Don Abel · Online store & coffee school", desc: "A store that is also a school: seven brewing methods in 3D to follow step by step, an interactive grind guide and a dial to meet each coffee." } },
@@ -849,7 +849,7 @@ const cardTpl = {
       <button class="site-shot" data-open="${p.id}" data-cursor="${t("cat.view")}" aria-label="${esc(p[lang].title)}">
         <span class="browser">
           <span class="br-bar"><span class="br-dots"><i></i><i></i><i></i></span><span class="br-url">https://${esc(p.client)}</span></span>
-          <span class="br-view"><video data-live data-src="${p.clips[0]}" loop muted playsinline preload="none" poster="${p.images[0]}"></video></span>
+          <span class="br-view"><video data-live data-src="${p.clips[p.cover]}" loop muted playsinline preload="none" poster="${p.images[p.cover]}"></video></span>
         </span>
         <span class="site-phone"><span class="slides" data-preview="${p.id}">${imgs(p.phone, 5)}</span></span>
       </button>
